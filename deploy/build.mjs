@@ -42,6 +42,22 @@ const run = (cmd, ...args) => execFileSync(cmd, args, { cwd: react, stdio: 'inhe
 run('npm', 'ci', '--no-audit', '--no-fund')
 run('npx', 'vite', 'build', '--base=/VC-Original/', `--outDir=${path.join(out, 'VC-Original')}`)
 
+// 파비콘. 사이트의 모든 페이지가 같은 아이콘을 쓴다. 새로 추가되는 페이지에도 적용된다.
+await cp(path.join(root, 'deploy/icons'), out, { recursive: true })
+const ICONS = [
+  '<link rel="icon" href="/favicon.ico" sizes="48x48">',
+  '<link rel="icon" href="/favicon.svg" type="image/svg+xml">',
+  '<link rel="apple-touch-icon" href="/apple-touch-icon.png">',
+].join('\n')
+for (const file of await readdir(out, { recursive: true })) {
+  if (!file.endsWith('.html')) continue
+  const full = path.join(out, file)
+  const html = await readFile(full, 'utf8')
+  if (!html.includes('</head>')) continue // 다른 페이지에 끼워 넣는 조각 파일
+  const bare = html.replace(/[ \t]*<link\b[^>]*\brel=["'](?:shortcut icon|icon|apple-touch-icon)["'][^>]*>\r?\n?/gi, '')
+  await writeFile(full, bare.replace('</head>', () => `${ICONS}\n</head>`))
+}
+
 // 검색엔진 제외. 새로 추가되는 페이지와 파일에도 모두 적용된다.
 // robots.txt로 크롤링을 막으면 검색엔진이 이 헤더를 읽지 못하므로 만들지 않는다.
 await writeFile(path.join(out, '_headers'), '/*\n  X-Robots-Tag: noindex, nofollow\n')
