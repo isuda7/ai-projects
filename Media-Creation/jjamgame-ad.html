@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>짬게임 광고 총기획 | AI 영상·음악 창작</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;700&display=swap">
+  <link rel="stylesheet" href="./style.css">
+  <style>
+    .board { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 28px 20px; }
+    .board p { margin-top: 10px; font-size: 15px; line-height: 1.5; }
+    .board .small { margin-top: 2px; font-size: 14px; }
+    .frame { aspect-ratio: 9 / 16; background: #0b0c10; color: #fff; overflow: hidden; display: flex; flex-direction: column; border-radius: 10px; }
+    .frame b { padding: 26px 10px 14px; text-align: center; font-size: 21px; line-height: 1.25; }
+    .frame .draw { flex: 1; margin: 0 12px 14px; padding: 14px; display: grid; place-content: center; text-align: center; background: #ffcf3f; color: #241f2c; font-size: 15px; border-radius: 8px; }
+    .frame .land, .frame .mont { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 4px; padding-bottom: 14px; }
+    .frame .land img { flex: 1; min-height: 0; object-fit: cover; }
+    .frame .mont { padding-bottom: 12px; }
+    .frame .port { flex: 1; overflow: hidden; padding: 0 22px; }
+    .frame .logo { flex: 1; margin: 0; padding-bottom: 60px; display: grid; justify-items: center; align-content: center; gap: 12px; font-size: 26px; font-weight: 700; }
+    .frame .logo svg { width: 64px; }
+    .order { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px; }
+    .order > li { position: relative; border: 2px solid var(--ink); border-radius: 10px; padding: 16px; }
+    .order > li + li::before { content: "→"; position: absolute; left: -32px; top: 50%; translate: 0 -50%; font-size: 22px; font-weight: 700; }
+    .order p { margin-top: 6px; font-size: 15px; }
+    .lyrics { white-space: pre-line; border-left: 0; font-size: 18px; line-height: 1.8; }
+    @media (max-width: 900px) {
+      .board { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+      .order { grid-template-columns: minmax(0, 1fr); }
+      .order > li + li::before { content: "↓"; left: 50%; top: -34px; translate: -50% 0; }
+    }
+    @media (min-width: 901px) { .three { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <nav class="menu" aria-label="AI 영상·음악 창작">
+      <a href="./">현재 상태</a>
+      <a href="./jjamgame-ad.html" aria-current="page">짬게임 광고</a>
+      <a href="./plan.html">제작 계획</a>
+      <a href="./workflow.html">진행 방법</a>
+      <a href="./dry-run.html">드라이 런</a>
+      <a href="./tools.html">도구와 규칙</a>
+      <a href="./log.html">과정 기록</a>
+      <a class="hub" href="../">전체 프로젝트</a>
+    </nav>
+    <div class="title">
+      <h1>짬게임 광고 총기획: 일곱 가지를 정하고, 세 매듭으로 만듭니다</h1>
+      <p>세로 30초 광고 한 편에 게임 화면, 움직이는 장면, 그림, 노래, 효과음, 자막을 함께 넣습니다. 기획할 것마다 기본안을 채워 두었으니, 다른 것만 고치면 됩니다.</p>
+    </div>
+  </header>
+  <main>
+<section class="band">
+<h2>무엇을 기획해야 하나</h2>
+<table>
+<thead><tr><th scope="col">기획할 것</th><th scope="col">정해야 하는 것</th><th scope="col">기본안</th></tr></thead>
+<tbody>
+<tr><td data-l="기획할 것"><span>1. 알릴 것</span></td><td data-l="정해야 하는 것"><span>누가 보고, 무엇을 기억하고, 무엇을 하게 할지</span></td><td data-l="기본안"><span>짬이 날 때 휴대폰을 켜는 사람에게 "짬이 나면 짬게임"을 남기고, 웹에서 첫 판을 하게 한다</span></td></tr>
+<tr><td data-l="기획할 것"><span>2. 이야기</span></td><td data-l="정해야 하는 것"><span>30초 동안 무슨 일이 일어나는지</span></td><td data-l="기본안"><span>컵라면 3분을 기다리며 게임 세 판을 하다가 라면이 붇는다</span></td></tr>
+<tr><td data-l="기획할 것"><span>3. 보여 줄 게임</span></td><td data-l="정해야 하는 것"><span>다섯 게임 가운데 무엇을, 어느 순간을</span></td><td data-l="기본안"><span>골목체전, 마구시리즈 축구, 퇴근 타이쿤을 크게, 짬머니 뻥차트를 짧게. 훈수금지는 그림과 소리가 들어간 뒤에</span></td></tr>
+<tr><td data-l="기획할 것"><span>4. 소리</span></td><td data-l="정해야 하는 것"><span>노래, 효과음, 목소리의 역할</span></td><td data-l="기본안"><span>노래가 끌고 간다. 가사가 곧 장면 설명이라 내레이션은 넣지 않는다. 효과음은 게임 타격음, 타이머, 라면 뚜껑</span></td></tr>
+<tr><td data-l="기획할 것"><span>5. 화면</span></td><td data-l="정해야 하는 것"><span>직접 만들 장면, 그림체, 움직이는 그래픽</span></td><td data-l="기본안"><span>라면 장면 세 개만 Flow로 만들고 나머지는 실제 게임 화면. 가로 게임은 세로 화면에서 작아지므로 인물 쪽을 확대한다. 그림체는 골목체전에 맞춘다</span></td></tr>
+<tr><td data-l="기획할 것"><span>6. 글자</span></td><td data-l="정해야 하는 것"><span>자막, 게임 이름, 마지막 문구</span></td><td data-l="기본안"><span>소리를 꺼도 이해되도록 장면마다 한 줄. 마지막은 "켜면 바로 첫 판, 짬게임"</span></td></tr>
+<tr><td data-l="기획할 것"><span>7. 규격과 공개</span></td><td data-l="정해야 하는 것"><span>크기, 길이, 올릴 곳, 표시, 이용 조건</span></td><td data-l="기본안"><span>세로 1080×1920, 30초. 유튜브 쇼츠에 먼저 올리고 인스타그램 릴스에도 쓴다</span></td></tr>
+</tbody>
+</table>
+</section>
+<section class="band soft">
+<h2>정하는 순서</h2>
+<p class="lead">앞이 바뀌면 뒤가 모두 바뀝니다. 그래서 알릴 것과 이야기는 먼저 정하고, 가운데 세 가지는 임시로 만든 광고를 보면서 함께 고칩니다.</p>
+<ol class="order">
+  <li><h3>알릴 것</h3><p>모든 판단의 기준</p></li>
+  <li><h3>이야기, 보여 줄 게임</h3><p>30초의 뼈대</p></li>
+  <li><h3>소리, 화면, 글자</h3><p>노래의 박자가 장면 길이를 정하고, 자막이 장면을 따라감</p></li>
+  <li><h3>규격과 공개</h3><p>세로 크기만 먼저 정하고, 나머지는 마지막에</p></li>
+</ol>
+</section>
+<section class="band">
+<h2>기본안: "라면이 불었다"</h2>
+<p class="lead">컵라면이 익는 3분은 게임 세 판을 할 수 있는 짬입니다. 한 판만 더 하다가 라면이 붇습니다. 게임이 재미있다는 말을 하지 않고 불은 라면으로 보여 줍니다.</p>
+<ol class="board">
+<li><div class="frame k-flow"><b>컵라면 3분. 뭐 하지?</b><p class="draw">컵라면에 물을 붓고 3분 타이머를 켠다</p></div><p><strong>0~3초</strong> 컵라면에 물을 붓고 3분 타이머를 켠다</p><p class="small">Flow 장면</p></li>
+<li><div class="frame k-land"><b>닭싸움 한 판</b><div class="land"><img src="./media/jjam/alley-dak.webp" alt="" style="object-position:30% 0"></div></div><p><strong>3~8초</strong> 골목체전 닭싸움</p><p class="small">실제 게임 화면</p></li>
+<li><div class="frame k-flow"><b>아직 2분</b><p class="draw">컵라면 뚜껑 위의 타이머, 2:00</p></div><p><strong>8~9초</strong> 컵라면 뚜껑 위의 타이머, 2:00</p><p class="small">Flow 장면</p></li>
+<li><div class="frame k-land"><b>슛 한 방</b><div class="land"><img src="./media/jjam/magu-soccer-shoot.webp" alt="" style="object-position:50% 0"></div></div><p><strong>9~14초</strong> 마구시리즈 축구</p><p class="small">실제 게임 화면</p></li>
+<li><div class="frame k-flow"><b>남은 건 1분</b><p class="draw">컵라면 뚜껑 위의 타이머, 1:00</p></div><p><strong>14~15초</strong> 컵라면 뚜껑 위의 타이머, 1:00</p><p class="small">앞 장면 다시 쓰기</p></li>
+<li><div class="frame k-port"><b>떡볶이 완판</b><div class="port"><img src="./media/jjam/after-work-rush.webp" alt=""></div></div><p><strong>15~20초</strong> 퇴근 타이쿤 점심 장사</p><p class="small">실제 게임 화면</p></li>
+<li><div class="frame k-mont"><b>한 판만 더!</b><div class="mont"><img src="./media/jjam/alley-tug.webp" alt=""><img src="./media/jjam/alley-water.webp" alt=""><img src="./media/jjam/chart-crop.webp" alt=""></div></div><p><strong>20~25초</strong> 줄다리기, 물풍선 싸움, 뻥차트가 박자에 맞춰 지나간다</p><p class="small">실제 게임 화면</p></li>
+<li><div class="frame k-flow"><b>라면이 불었다</b><p class="draw">노래가 뚝 끊긴다. 뚜껑을 열면 퉁퉁 불은 라면</p></div><p><strong>25~28초</strong> 노래가 뚝 끊긴다. 뚜껑을 열면 퉁퉁 불은 라면</p><p class="small">Flow 장면</p></li>
+<li><div class="frame k-logo"><b>켜면 바로 첫 판</b><p class="logo"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#1a1d27"/><path d="M24 20l22 12-22 12z" fill="#ff542e"/></svg>짬게임</p></div><p><strong>28~30초</strong> 로고와 마지막 문구</p><p class="small">그래픽</p></li>
+</ol>
+<div class="cols two after">
+  <div><h3>노랫말 초안</h3><p class="lyrics">컵라면 삼 분, 닭싸움 한 판
+아직도 이 분, 슛 한 방
+남은 건 일 분, 떡볶이 완판
+짬이 나면 짬게임, 짬 짬 짬게임
+한 판만 더 짬게임, 짬 짬 짬게임</p></div>
+  <div><h3>이 이야기를 고른 이유</h3><ul class="list">
+    <li>"1분이면 한 판"이라는 짬게임의 특징이 설명 없이 전해집니다.</li>
+    <li>부엌 한 곳, 주인공 한 명이라 AI가 어려워하는 "같은 인물 유지하기"가 쉬워집니다.</li>
+    <li>새로 만들 장면이 세 개뿐이고, 나머지는 이미 있는 게임 화면입니다.</li>
+  </ul></div>
+</div>
+</section>
+<section class="band soft">
+<h2>들어가는 창작 요소</h2>
+<p class="lead">광고에 필요한 것만 넣었습니다. 내레이션은 노래와 겹쳐서 뺐습니다.</p>
+<table>
+<thead><tr><th scope="col">요소</th><th scope="col">하는 일</th><th scope="col">만드는 방법</th><th scope="col">비용과 한도</th></tr></thead>
+<tbody>
+<tr><td data-l="요소"><span>게임 화면</span></td><td data-l="하는 일"><span>광고의 절반 이상. 진짜 재미를 보여 줌</span></td><td data-l="만드는 방법"><span>Claude가 게임을 직접 조작하며 녹화</span></td><td data-l="비용과 한도"><span>없음</span></td></tr>
+<tr><td data-l="요소"><span>움직이는 장면</span></td><td data-l="하는 일"><span>라면 이야기. 여는 장면, 기다리는 컵라면, 불은 라면</span></td><td data-l="만드는 방법"><span>그림은 제미나이, 움직임은 Flow</span></td><td data-l="비용과 한도"><span>5초를 360p로 다섯 번 뽑아 장면마다 25크레딧. 세 장면 75크레딧이라 하루 50크레딧으로 이틀</span></td></tr>
+<tr><td data-l="요소"><span>그림</span></td><td data-l="하는 일"><span>주인공과 부엌의 기준 그림</span></td><td data-l="만드는 방법"><span>제미나이</span></td><td data-l="비용과 한도"><span>Gemini Pro 사용량 안에서</span></td></tr>
+<tr><td data-l="요소"><span>노래</span></td><td data-l="하는 일"><span>박자가 장면을 자르고, 뚝 끊기며 반전을 만듦</span></td><td data-l="만드는 방법"><span>공개 모델 ACE-Step 1.5를 Claude가 실행. 광고에 쓸 수 있음</span></td><td data-l="비용과 한도"><span>없음</span></td></tr>
+<tr><td data-l="요소"><span>효과음</span></td><td data-l="하는 일"><span>타격감과 웃음 포인트</span></td><td data-l="만드는 방법"><span>게임에 이미 있는 소리와 Claude가 코드로 만든 소리</span></td><td data-l="비용과 한도"><span>없음</span></td></tr>
+<tr><td data-l="요소"><span>자막과 그래픽</span></td><td data-l="하는 일"><span>타이머, 장면 문구, 로고</span></td><td data-l="만드는 방법"><span>Claude가 코드로 제작. 글꼴은 짬게임이 쓰는 프리텐다드</span></td><td data-l="비용과 한도"><span>없음</span></td></tr>
+<tr><td data-l="요소"><span>표지와 올릴 글</span></td><td data-l="하는 일"><span>누르게 만드는 첫 화면, 제목, 설명</span></td><td data-l="만드는 방법"><span>Claude</span></td><td data-l="비용과 한도"><span>없음</span></td></tr>
+</tbody>
+</table>
+</section>
+<section class="band">
+<h2>진행은 세 매듭입니다</h2>
+<p class="lead">드라이 런은 다시 하지 않습니다. 빈 내용으로 끝까지 통과하는 것은 <a href="./dry-run.html">이미 확인</a>했고, 이제는 실제 내용으로 이어 보는 편이 더 많이 알려 줍니다.</p>
+<ol class="steps three">
+  <li class="next"><b>매듭 1</b><h3>워킹 스켈레톤</h3><p>30초 광고를 임시 재료로 처음부터 끝까지 잇습니다. 게임 화면, 노래, 효과음, 자막은 진짜를 넣고 라면 장면만 멈춘 그림으로 둡니다. 비공개로 한 번 올려 휴대폰에서 봅니다.</p><p><strong>여기서 판단할 것:</strong> 이야기가 통하는지, 노래가 맞는지</p></li>
+  <li><b>매듭 2</b><h3>살 붙이기</h3><p>라면 장면을 Flow로 만들어 바꿔 끼우고, 노래를 확정하고, 게임의 가장 좋은 순간을 다시 녹화합니다. 약한 곳부터 하나씩 바꿉니다.</p><p><strong>여기서 판단할 것:</strong> 공개해도 부끄럽지 않은지</p></li>
+  <li><b>매듭 3</b><h3>공개</h3><p>표지, 제목, 설명을 붙이고 이용 조건을 확인한 뒤 올립니다. 일주일 뒤 어디서 넘겼는지 보고 다음 광고에 반영합니다.</p><p><strong>여기서 판단할 것:</strong> 다음 편에서 바꿀 것 하나</p></li>
+</ol>
+</section>
+<section class="band soft">
+<h2>내가 할 일</h2>
+<table>
+<thead><tr><th scope="col">언제</th><th scope="col">할 일</th><th scope="col">왜 직접 해야 하나</th></tr></thead>
+<tbody>
+<tr><td data-l="언제"><span>시작 전</span></td><td data-l="할 일"><span>기본안에서 다른 점 말하기</span></td><td data-l="왜 직접 해야 하나"><span>광고의 방향은 대신 정할 수 없음</span></td></tr>
+<tr><td data-l="언제"><span>시작 전</span></td><td data-l="할 일"><span>골목체전과 퇴근 타이쿤 주소의 접속 허용하기</span></td><td data-l="왜 직접 해야 하나"><span>Claude의 작업 환경에서 두 게임이 막혀 있어 아직 녹화할 수 없음</span></td></tr>
+<tr><td data-l="언제"><span>매듭 1</span></td><td data-l="할 일"><span>노래 후보를 듣고 고르기, 임시 광고 보고 답하기</span></td><td data-l="왜 직접 해야 하나"><span>Claude는 소리를 들을 수 없음</span></td></tr>
+<tr><td data-l="언제"><span>매듭 2</span></td><td data-l="할 일"><span>제미나이에서 기준 그림, Flow에서 라면 장면을 만들어 내려받기. 이틀에 나눠서</span></td><td data-l="왜 직접 해야 하나"><span>본인 계정으로 로그인해야 함. 지시문은 Claude가 준비</span></td></tr>
+<tr><td data-l="언제"><span>매듭 3</span></td><td data-l="할 일"><span>채널에 올리고 프로필에 짬게임 주소 넣기</span></td><td data-l="왜 직접 해야 하나"><span>본인 계정. <a href="https://support.google.com/youtube/answer/13748639?hl=en">쇼츠의 설명과 댓글에 적은 주소는 눌리지 않음</a></span></td></tr>
+</tbody>
+</table>
+<p class="after">지금 계획대로면 새로 결제할 것은 없습니다.</p>
+</section>
+<section class="band">
+<h2>직접 확인한 것</h2>
+<div class="cols two">
+  <figure><video controls playsinline preload="none" poster="./media/jjam/record-test.jpg" src="./media/jjam/record-test.mp4"></video><figcaption><strong>게임 화면 자동 녹화: 됩니다.</strong> 마구시리즈 축구를 Claude가 조작하며 찍은 6초입니다. 소리는 아직 없고, 광고에 쓸 만큼 잘한 판은 아닙니다.</figcaption></figure>
+  <div><h3>AI 보컬 노래: 무료로 됩니다.</h3><p>위 노랫말로 30초짜리 두 곡을 만들었습니다. 한 곡에 1분이 안 걸렸고 개수 한도도 없습니다. 쓴 모델은 <a href="https://huggingface.co/ACE-Music/Ace-Step1.5">상업적으로 써도 된다고 밝힌</a> ACE-Step 1.5(MIT)입니다.</p>
+  <p class="after small">노래 후보 1</p><audio controls preload="none" src="./media/jjam/song-1.mp3"></audio>
+  <p class="after small">노래 후보 2</p><audio controls preload="none" src="./media/jjam/song-2.mp3"></audio>
+  <p class="after">음성 인식 프로그램으로 확인하니 앞부분 노랫말은 대체로 알아들었지만 "짬게임"은 두 곡 모두 다른 말로 들었습니다. 이름이 또렷하게 들리는지 직접 듣고 판단해야 합니다.</p></div>
+</div>
+</section>
+<section class="band soft">
+<h2>조심할 것</h2>
+<ul class="list">
+  <li><strong>Flow 장면에는 눈에 보이는 표시가 들어갑니다.</strong> <a href="https://support.google.com/flow/answer/16353333?hl=en">한국에서는 자동</a>이고, 지우거나 잘라 내지 않습니다. 싫다면 라면 장면을 휴대폰으로 직접 찍는 방법이 있습니다. 무료이고 표시도 없습니다.</li>
+  <li><strong>구글은 광고에 써도 된다고도, 안 된다고도 적지 않았습니다.</strong> 결과물의 소유권을 주장하지 않는다는 문구만 있습니다. 그래서 노래처럼 다른 방법이 있는 요소는 조건이 분명한 쪽을 씁니다.</li>
+  <li><strong>게임과 다른 내용으로 광고하면 안 됩니다.</strong> <a href="https://www.wipo.int/wipolex/en/legislation/details/13929">게임산업법 34조</a>가 등급받은 내용과 다른 광고, 사행심을 부추기는 광고를 막습니다. 게임 장면은 실제 화면만 쓰고, 뻥차트는 돈을 번다는 느낌으로 쓰지 않습니다. 2013년 조문으로 확인했으니 공개 전에 지금 조문을 다시 봅니다.</li>
+  <li><strong>시험판의 등급분류 절차를 확인해야 합니다.</strong> 시험용 게임은 등급분류 예외가 될 수 있지만 정해진 기준과 절차가 있습니다. 광고로 사람을 모으기 전에 확인합니다.</li>
+  <li><strong>퇴근 타이쿤은 아직 가칭입니다.</strong> 이름이 바뀌어도 광고를 다시 만들지 않도록 화면에 이름을 적지 않습니다.</li>
+  <li><strong>AI 사용은 표시합니다.</strong> 유튜브는 AI 음악이 영상의 중심이면 <a href="https://support.google.com/youtube/answer/14328491?hl=en">표시하라고</a> 합니다.</li>
+</ul>
+</section>
+  </main>
+  <footer class="band">2026년 12월 28일 기준. 매듭 하나가 끝날 때마다 업데이트합니다.</footer>
+</body>
+</html>
