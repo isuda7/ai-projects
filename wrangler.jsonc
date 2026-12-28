@@ -1,0 +1,16 @@
+{
+  "name": "ai-projects-convention",
+  "main": "deploy/worker.mjs",
+  "compatibility_date": "2026-12-01",
+  // 주소는 아래 도메인 하나만 연다.
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "convention.ddanjitgames.com", "custom_domain": true }],
+  "build": { "command": "node deploy/build.mjs" },
+  "assets": {
+    "directory": ".site",
+    "binding": "ASSETS",
+    // .html 주소를 그대로 유지한다. 메뉴의 현재 위치 표시가 파일 이름을 쓴다.
+    "html_handling": "none"
+  }
+}

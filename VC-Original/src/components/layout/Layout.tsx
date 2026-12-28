@@ -1,6 +1,6 @@
 import React from 'react';
 import Header from './Header';
-import styles from './layout.module.scss';
+import styles from './Layout.module.scss';
 
 interface LayoutProps {
   children: React.ReactNode;

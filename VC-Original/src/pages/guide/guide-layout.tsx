@@ -201,7 +201,7 @@ const GuideLayout = ({ children }: GuideLayoutProps) => {
               <Breadcrumb>
                 <BreadcrumbList className="sm:gap-2 text-xs">
                   <BreadcrumbItem>
-                    <BreadcrumbLink href="/guide/dashboard" className="flex items-center">
+                    <BreadcrumbLink href={`${import.meta.env.BASE_URL}guide/dashboard`} className="flex items-center">
                       <Home className="w-3.5 h-3.5" />
                     </BreadcrumbLink>
                   </BreadcrumbItem>
