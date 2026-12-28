@@ -90,3 +90,4 @@ footer { font-size: 14px; color: var(--mute); }
   td::before { content: attr(data-l); color: var(--mute); font-weight: 400; font-size: 14px; }
 }
 @media (max-width: 480px) { .steps { grid-template-columns: minmax(0, 1fr); } }
+@media (min-width: 901px) { .days { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
