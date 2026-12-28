@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>제작 계획 | AI 영상·음악 창작</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;700&display=swap">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="top">
+    <nav class="menu" aria-label="AI 영상·음악 창작">
+      <a href="./">현재 상태</a>
+      <a href="./plan.html" aria-current="page">제작 계획</a>
+      <a href="./workflow.html">진행 방법</a>
+      <a href="./tools.html">도구와 규칙</a>
+      <a href="./log.html">과정 기록</a>
+      <a class="hub" href="../">전체 프로젝트</a>
+    </nav>
+<div class="title">
+      <h1>1분 영상 한 편을 10일에, 추가 결제 없이 만드는 계획입니다</h1>
+      <p>Claude Max와 Gemini Pro를 쓰고 나머지 외부 도구는 무료로만 씁니다. 공식 자료의 한도로 계산한 계획이며, Flow와 제미나이 음악은 아직 직접 시험하지 않았습니다.</p>
+    </div>
+  </header>
+  <main>
+<section class="band">
+<h2>10일 순서</h2>
+<ol class="steps days">
+  <li><b>1일째</b><h3>설계</h3><p>대본, 10초 장면 6개의 장면표, 지시문을 완성합니다.</p></li>
+  <li><b>2일째</b><h3>소리와 기준 그림</h3><p>음악, 내레이션, 기준 그림을 만듭니다. 제미나이 한도에 걸리면 다음 날 이어갑니다.</p></li>
+  <li class="next"><b>3~8일째</b><h3>장면 만들기</h3><p>하루 50크레딧으로 장면을 하나씩 완성합니다.</p></li>
+  <li><b>9일째</b><h3>합치기</h3><p>장면, 소리, 자막을 합칩니다.</p></li>
+  <li><b>10일째</b><h3>검토</h3><p>아쉬운 장면만 다시 뽑습니다.</p></li>
+</ol>
+<p class="after">한 달에 1분 영상 세 편을 만들 수 있고, 월 1,000크레딧은 다시 뽑기용으로 남습니다. 더 긴 영상은 같은 방식으로 날짜를 늘려 만듭니다.</p>
+</section>
+<section class="band soft">
+<h2>단계별 도구와 한도</h2>
+<table>
+  <thead><tr><th scope="col">단계</th><th scope="col">기본 도구</th><th scope="col">한도</th><th scope="col">주의할 점</th></tr></thead>
+  <tbody>
+    <tr>
+      <td data-l="단계"><span>글, 장면표, 지시문</span></td>
+      <td data-l="기본 도구"><span>Claude</span></td>
+      <td data-l="한도"><span>Claude Max 사용량 안에서</span></td>
+      <td data-l="주의할 점"><span>제미나이에게 다른 의견을 받을 수 있음</span></td>
+    </tr>
+    <tr>
+      <td data-l="단계"><span>그림</span></td>
+      <td data-l="기본 도구"><span>제미나이</span></td>
+      <td data-l="한도"><span><a href="https://support.google.com/gemini/answer/16275805?hl=en-GB">무료의 4배 사용량</a>. 장수는 공개되지 않음</span></td>
+      <td data-l="주의할 점"><span>5시간마다 채워지고 주간 한도가 있음</span></td>
+    </tr>
+    <tr>
+      <td data-l="단계"><span>움직이는 장면</span></td>
+      <td data-l="기본 도구"><span>Google Flow</span></td>
+      <td data-l="한도"><span><a href="https://support.google.com/flow/answer/16526234?hl=en">월 1,000크레딧과 하루 50크레딧</a>. 한 장면 최대 15초</span></td>
+      <td data-l="주의할 점"><span>한국에서는 <a href="https://support.google.com/flow/answer/16353333?hl=en">눈에 보이는 워터마크</a>가 자동으로 들어감</span></td>
+    </tr>
+    <tr>
+      <td data-l="단계"><span>노래, 배경음악</span></td>
+      <td data-l="기본 도구"><span>제미나이</span></td>
+      <td data-l="한도"><span><a href="https://gemini.google/kr/overview/music-generation/?hl=ko">한 곡 최대 3분</a>, 보컬 선택 가능</span></td>
+      <td data-l="주의할 점"><span>곡 수 한도는 공개되지 않음</span></td>
+    </tr>
+    <tr>
+      <td data-l="단계"><span>내레이션</span></td>
+      <td data-l="기본 도구"><span>직접 녹음, Vrew</span></td>
+      <td data-l="한도"><span>Vrew 무료는 <a href="https://docs.channel.io/vrew-kr/ko/articles/58dfc5fd">월 200크레딧</a>. AI 목소리 약 2만 자</span></td>
+      <td data-l="주의할 점"><span>감정 표현은 들어 보고 판단해야 함</span></td>
+    </tr>
+    <tr>
+      <td data-l="단계"><span>합치기, 자막</span></td>
+      <td data-l="기본 도구"><span>Claude</span></td>
+      <td data-l="한도"><span>추가 비용 없음</span></td>
+      <td data-l="주의할 점"><span>화면을 보며 고칠 때는 CapCut 무료</span></td>
+    </tr>
+  </tbody>
+</table>
+</section>
+<section class="band">
+<h2>한도로 만들 수 있는 양</h2>
+<p class="lead">10초 장면을 360p로 다섯 번 뽑아 하나를 고르고 1080p로 확대하는 것으로 계산했습니다. 장면 하나에 50크레딧이 듭니다.</p>
+<table>
+  <thead><tr><th scope="col">작업</th><th scope="col">하루</th><th scope="col">한 달(30일)</th></tr></thead>
+  <tbody>
+    <tr>
+      <td data-l="작업"><span>Flow 하루 50크레딧</span></td>
+      <td data-l="하루"><span>완성 장면 1개(10초)</span></td>
+      <td data-l="한 달(30일)"><span>완성 장면 30개(5분)</span></td>
+    </tr>
+    <tr>
+      <td data-l="작업"><span>Flow 월 1,000크레딧</span></td>
+      <td data-l="하루"><span>나눠 쓰기</span></td>
+      <td data-l="한 달(30일)"><span>완성 장면 20개(3분 20초)</span></td>
+    </tr>
+    <tr>
+      <td data-l="작업"><span>Vrew AI 목소리 200크레딧</span></td>
+      <td data-l="하루"><span>나눠 쓰기</span></td>
+      <td data-l="한 달(30일)"><span>약 2만 자(약 50분)</span></td>
+    </tr>
+    <tr>
+      <td data-l="작업"><span>Weave 이미지 150크레딧</span></td>
+      <td data-l="하루"><span>나눠 쓰기</span></td>
+      <td data-l="한 달(30일)"><span><a href="https://weave.figma.com/pricing">약 375장</a></span></td>
+    </tr>
+    <tr>
+      <td data-l="작업"><span>제미나이 그림과 음악</span></td>
+      <td data-l="하루"><span>개수가 공개되지 않음. 5시간마다 채워짐</span></td>
+      <td data-l="한 달(30일)"><span>주간 한도가 있음</span></td>
+    </tr>
+  </tbody>
+</table>
+<p class="after">이론상 한 달에 완성 영상 약 8분 분량입니다. 하루 크레딧은 다음 날로 넘어가지 않으므로 매일 쓰는 것이 유리합니다.</p>
+</section>
+<section class="band soft" id="paid">
+<h2>무료 한도로 방법이 없는 경우는 두 가지입니다</h2>
+<p class="lead">오래 걸리거나 번거로운 것은 결제할 이유로 보지 않습니다.</p>
+<table>
+  <thead><tr><th scope="col">하려는 일</th><th scope="col">먼저 쓸 무료 방법</th><th scope="col">그래도 유료가 필요한 때</th><th scope="col">유료 선택</th></tr></thead>
+  <tbody>
+    <tr>
+      <td data-l="하려는 일"><span>눈에 보이는 워터마크 없는 영상</span></td>
+      <td data-l="먼저 쓸 무료 방법"><span>직접 촬영하거나, Weave 무료 이미지에 Claude가 움직임을 더하기</span></td>
+      <td data-l="그래도 유료가 필요한 때"><span>AI가 만든 실사 움직임을 워터마크 없이 써야 할 때. 한국에서 Flow 워터마크는 Ultra 20배 요금제만 끌 수 있음</span></td>
+      <td data-l="유료 선택"><span><a href="https://magichour.ai/blog/kling-ai-pricing">Kling Standard</a> 첫 달 $6.99, 이후 월 $8.80</span></td>
+    </tr>
+    <tr>
+      <td data-l="하려는 일"><span>노래를 음원으로 팔거나 광고에 쓰기</span></td>
+      <td data-l="먼저 쓸 무료 방법"><span>Claude가 악보를 만들고 직접 부르거나 연주해 녹음하기</span></td>
+      <td data-l="그래도 유료가 필요한 때"><span>AI 보컬을 쓰면서 상업적 이용 허락이 분명해야 할 때. 제미나이는 이를 명시한 안내를 찾지 못했고 Suno 무료는 상업적 이용 불가</span></td>
+      <td data-l="유료 선택"><span><a href="https://www.suno.com/pricing">Suno Pro</a> <a href="https://magichour.ai/blog/suno-pricing">월 $10</a></span></td>
+    </tr>
+  </tbody>
+</table>
+<p class="after small">가격은 2026년 12월 28일에 정리했습니다. Kling 가격은 경쟁사가 12월 20일에 확인한 값이라 결제 전에 다시 확인해야 합니다.</p>
+</section>
+  </main>
+  <footer class="band"><p>2026년 12월 28일 기준. 단계 하나가 끝날 때마다 업데이트합니다.</p></footer>
+</body>
+</html>

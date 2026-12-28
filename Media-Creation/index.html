@@ -13,6 +13,7 @@
   <header class="top">
     <nav class="menu" aria-label="AI 영상·음악 창작">
       <a href="./" aria-current="page">현재 상태</a>
+      <a href="./plan.html">제작 계획</a>
       <a href="./workflow.html">진행 방법</a>
       <a href="./tools.html">도구와 규칙</a>
       <a href="./log.html">과정 기록</a>
@@ -21,7 +22,7 @@
 <div class="hero">
       <div>
         <h1>AI로 영상과 음악을 만들 수 있습니다</h1>
-        <p>새로 결제하지 않고 그림, 음악, 한국어 목소리, 자막을 만들어 22초 영상 한 편으로 합쳤습니다. 실사처럼 움직이는 장면과 보컬이 있는 노래는 외부 도구가 필요하고, 아직 시험하지 않았습니다.</p>
+        <p>새로 결제하지 않고 그림, 음악, 한국어 목소리, 자막을 만들어 22초 영상 한 편으로 합쳤습니다. 실사처럼 움직이는 장면과 보컬이 있는 노래는 Gemini Pro로 할 수 있을 것으로 보지만, 아직 시험하지 않았습니다.</p>
       </div>
       <figure>
         <video controls preload="metadata" playsinline poster="./media/video-poster.jpg" src="./media/video-test.mp4" aria-label="22초 시험 영상"></video>
@@ -34,9 +35,9 @@
 <h2>창작 대상을 기획할 차례입니다</h2>
 <ol class="steps">
   <li class="done"><b>완료</b><h3>가능성 확인</h3><p>작업별로 직접 시험하거나 공식 자료로 확인</p></li>
-  <li class="done"><b>완료</b><h3>플랫폼을 섞어 쓰는 방법</h3><p>단계마다 맞는 도구를 고르는 기준 정리</p></li>
+  <li class="done"><b>완료</b><h3>도구와 조건 정하기</h3><p>Claude Max와 Gemini Pro, 나머지는 무료 도구로 <a href="./plan.html">제작 계획</a>을 세움</p></li>
   <li class="next"><b>다음</b><h3>창작 대상 기획</h3><p>무엇을 만들지 정하기. 아직 정하지 않음</p></li>
-  <li><b>선택</b><h3>외부 도구 시험</h3><p>움직이는 장면이나 보컬을 먼저 확인하고 싶을 때</p></li>
+  <li><b>먼저 해도 됨</b><h3>10초 장면 시험</h3><p>Flow로 한 장면을 만들어 화질과 워터마크 확인</p></li>
 </ol>
 </section>
 <section class="band soft">
@@ -89,21 +90,21 @@
     </tr>
     <tr>
       <td data-l="작업"><span>실사처럼 움직이는 장면</span></td>
-      <td data-l="판정"><span><span class="ext">외부 도구 필요</span></span></td>
+      <td data-l="판정"><span><span class="ext">Gemini Pro로 가능</span></span></td>
       <td data-l="확인한 방법"><span>공식 자료만 확인</span></td>
-      <td data-l="어디까지 되나"><span><a href="https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/">Gemini Omni 1.2 Flash</a> 기준 한 번에 3~15초, 최대 4K로 확대</span></td>
+      <td data-l="어디까지 되나"><span><a href="https://support.google.com/flow/answer/16352836">Google Flow</a> 기준 한 번에 3~15초. 한국어 대사는 <a href="https://ai.google.dev/gemini-api/docs/omni?hl=ko">공식 평가가 없어</a> 결과가 들쭉날쭉할 수 있음</span></td>
     </tr>
     <tr>
       <td data-l="작업"><span>보컬이 있는 노래</span></td>
-      <td data-l="판정"><span><span class="ext">외부 도구 필요</span></span></td>
+      <td data-l="판정"><span><span class="ext">Gemini Pro로 가능</span></span></td>
       <td data-l="확인한 방법"><span>공식 자료만 확인</span></td>
-      <td data-l="어디까지 되나"><span><a href="https://help.suno.com/en/articles/13924929">Suno v6</a> 기준 한 번에 최대 8분</span></td>
+      <td data-l="어디까지 되나"><span><a href="https://gemini.google/kr/overview/music-generation/?hl=ko">제미나이 앱</a> 기준 한 곡 최대 3분</span></td>
     </tr>
     <tr>
       <td data-l="작업"><span>감정이 풍부한 목소리</span></td>
-      <td data-l="판정"><span><span class="ext">외부 도구나 직접 녹음 필요</span></span></td>
-      <td data-l="확인한 방법"><span>요금만 확인</span></td>
-      <td data-l="어디까지 되나"><span><a href="https://elevenlabs.io/ko/pricing">ElevenLabs</a> 무료 요금제는 월 1만 크레딧, 상업적 이용은 제한적</span></td>
+      <td data-l="판정"><span><span class="yes">직접 녹음으로 가능</span></span></td>
+      <td data-l="확인한 방법"><span>공식 자료만 확인</span></td>
+      <td data-l="어디까지 되나"><span>Vrew 무료 AI 목소리도 후보. ElevenLabs 무료는 <a href="https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform">상업적 이용 불가, 출처 표시 필수</a></span></td>
     </tr>
   </tbody>
 </table>
@@ -121,17 +122,17 @@
     <tr>
       <td data-l="범위"><span>움직이는 장면을 이어 붙인 1~3분 영상</span></td>
       <td data-l="상태"><span>가능할 것으로 봄</span></td>
-      <td data-l="필요한 것"><span>영상 도구. 3~15초 장면을 여러 개 만들어 연결</span></td>
+      <td data-l="필요한 것"><span>Gemini Pro의 Flow. 3~15초 장면을 여러 개 만들어 연결</span></td>
     </tr>
     <tr>
-      <td data-l="범위"><span>가사와 보컬이 있는 완성곡</span></td>
+      <td data-l="범위"><span>가사와 보컬이 있는 3분 이내의 곡</span></td>
       <td data-l="상태"><span>가능할 것으로 봄</span></td>
-      <td data-l="필요한 것"><span>음악 도구. 상업적 이용은 유료 요금제</span></td>
+      <td data-l="필요한 것"><span>Gemini Pro. 음원 판매나 광고용이면 유료 음악 도구</span></td>
     </tr>
     <tr>
       <td data-l="범위"><span>같은 인물이 계속 나오는 긴 이야기</span></td>
       <td data-l="상태"><span><span class="hard">어려움</span></span></td>
-      <td data-l="필요한 것"><span>기준 이미지를 넣는 도구와 많은 재작업</span></td>
+      <td data-l="필요한 것"><span>기준 그림을 넣어 Flow에서 작업. 많은 재작업과 날짜</span></td>
     </tr>
     <tr>
       <td data-l="범위"><span>10분이 넘는 영상을 한 번에 자동 생성</span></td>
