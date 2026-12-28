@@ -1,6 +1,6 @@
 import { Link, useLocation } from 'react-router-dom';
 import { Home } from 'lucide-react';
-import styles from './header.module.scss';
+import styles from './Header.module.scss';
 
 const Header = () => {
   const location = useLocation();

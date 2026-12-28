@@ -4,3 +4,5 @@
 *.js
 Backend-Demo/backend/.dev.vars
 /Backend-Demo/backend/.wrangler
+/.site
+/.wrangler
