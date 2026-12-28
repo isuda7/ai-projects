@@ -26,6 +26,12 @@
     .order > li + li::before { content: "→"; position: absolute; left: -32px; top: 50%; translate: 0 -50%; font-size: 22px; font-weight: 700; }
     .order p { margin-top: 6px; font-size: 15px; }
     .lyrics { white-space: pre-line; border-left: 0; font-size: 18px; line-height: 1.8; }
+    .orders h4 { margin: 0; font-size: 18px; }
+    .orders p + p { margin-top: 8px; }
+    .orders + h3 { margin-top: 48px; }
+    .orders { margin-top: 20px; }
+    .list-gap { display: grid; gap: 32px; max-width: 1160px; }
+    .prompt { margin-top: 8px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 8px; background: #fff; font-size: 15px; line-height: 1.6; user-select: all; -webkit-user-select: all; }
     @media (max-width: 900px) {
       .board { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
       .order { grid-template-columns: minmax(0, 1fr); }
@@ -121,6 +127,46 @@
 </table>
 </section>
 <section class="band">
+<h2>라면 장면 제작 지시서</h2>
+<p class="lead">외부 도구에서는 아래 지시문을 그대로 붙여 넣기만 합니다. 그 도구에서는 글자와 소리가 없는 짧은 장면만 뽑고, 타이머 숫자, 자막, 노래, 효과음은 Claude가 편집에서 넣습니다. 그래서 문구나 길이를 고칠 때 장면을 다시 뽑지 않아도 됩니다.</p>
+<h3>1. 제미나이에서 기준 그림 네 장</h3>
+<p>지시문을 한 번 누르면 전체가 선택됩니다. 그림 1의 그림체가 마음에 들 때까지 고친 뒤에 나머지를 만듭니다.</p>
+<div class="cols two orders">
+<div><h4>그림 1. 물 붓기</h4><p class="small">함께 올릴 것: <a href="./media/jjam-alley-dak.webp" download>골목체전 화면 내려받기</a></p><p class="prompt" lang="en">Vertical 9:16 illustration. Hand-drawn 2D cartoon in the same style as the attached game screenshot: thick dark brown outlines, flat warm colors with soft watercolor shading, peach and orange palette. A small cozy kitchen at noon. At a wooden table, a Korean office worker in their late twenties with short black hair, a plain yellow T-shirt and a blue headband pours hot water from a kettle into a plain white paper cup of instant noodles with an orange band and no writing. The lid is half open and steam rises. Waist-up front view, the cup in the lower center, the top quarter of the picture is an empty plain wall. No text, no letters, no numbers, no logos anywhere.</p><p><strong>고르는 기준:</strong> 물줄기가 컵 안으로 들어가고, 손가락이 다섯 개이고, 컵에 글자가 없다</p></div>
+<div><h4>그림 2. 기다리는 컵라면</h4><p class="small">함께 올릴 것: 그림 1</p><p class="prompt" lang="en">Vertical 9:16 illustration in the same style, kitchen and cup as the attached picture. Close-up of the closed cup on the wooden table, seen slightly from above. A round white kitchen timer with a completely blank face sits on the lid. The cup fills the lower half, the background is softly simplified, the top quarter is empty. No text, no letters, no numbers, no logos anywhere.</p><p><strong>고르는 기준:</strong> 타이머 판이 비어 있다. 숫자는 편집 때 Claude가 넣는다</p></div>
+<div><h4>그림 3. 뚜껑 열기 전</h4><p class="small">함께 올릴 것: 그림 1</p><p class="prompt" lang="en">Vertical 9:16 illustration in the same style, with the same character, kitchen and cup as the attached picture. The character sits at the table behind the closed cup, one hand on the edge of the lid, smiling with excitement. Chest-up front view, the cup large in the lower center, the top quarter is an empty plain wall. No text, no letters, no numbers, no logos anywhere.</p><p><strong>고르는 기준:</strong> 그림 1과 같은 사람, 같은 컵으로 보인다</p></div>
+<div><h4>그림 4. 불은 라면</h4><p class="small">함께 올릴 것: 그림 3</p><p class="prompt" lang="en">Edit the attached picture. Keep the same framing, character, kitchen and cup. The lid is now off. Swollen, extra-thick noodles have soaked up all the soup and bulge high above the rim like a dome. The character stares at the cup with a blank, speechless face, mouth slightly open. No text, no letters, no numbers, no logos anywhere.</p><p><strong>고르는 기준:</strong> 그림 3과 자리와 구도가 같고, 면이 불은 것을 한눈에 안다</p></div>
+</div>
+<h3>2. Flow에서 장면 세 개</h3>
+<p>PC 웹에서 Video, Frames를 고르고 Omni Flash, 세로 9:16, 5초, 360p로 맞춥니다. 장면마다 모두 다섯 개를 뽑아 하나를 고릅니다. 장면 1을 먼저 뽑아 그림체가 유지되는지 보고 나머지를 뽑습니다. 고른 것만 1080p로 키워 내려받습니다.</p>
+<div class="orders list-gap">
+<div><h4>장면 1. 컵라면에 물 붓기</h4><p class="small">광고 0~3초 · 시작 그림: 그림 1</p><p class="prompt" lang="en">Static locked-off shot, one continuous take. The character keeps pouring hot water into the cup, steam rises, then they put the kettle down, press the lid closed with one hand and look at the cup expectantly. Smooth, simple hand-drawn 2D animation. The cup, face and kitchen stay exactly as in the start frame. The wall stays empty.</p><p><strong>고르는 기준:</strong> 3초 안에 뚜껑이 닫힌다. 얼굴과 컵 모양이 끝까지 그대로다</p><p><strong>기준에 안 맞으면 끝에 덧붙일 문장:</strong> <span lang="en">The lid is already closed by the second second.</span></p></div>
+<div><h4>장면 2. 기다리는 컵라면</h4><p class="small">광고 8~9초와 14~15초 · 시작 그림: 그림 2</p><p class="prompt" lang="en">Static locked-off close-up, one continuous take. For the first two seconds only thin steam drifts from under the lid. Then a hand enters from the right and impatiently taps its fingers on the table beside the cup. The cup and the blank timer do not move at all. Smooth, simple hand-drawn 2D animation.</p><p><strong>고르는 기준:</strong> 타이머가 움직이지 않고 비어 있다. 앞 2초와 손이 나오는 뒤 2초를 따로 잘라 쓸 수 있다</p><p><strong>기준에 안 맞으면 끝에 덧붙일 문장:</strong> <span lang="en">The timer face stays completely blank and still.</span></p></div>
+<div><h4>장면 3. 불은 라면</h4><p class="small">광고 25~28초 · 시작 그림: 그림 3, 끝 그림: 그림 4</p><p class="prompt" lang="en">Static locked-off shot, one continuous take. The smiling character pulls the lid off in the first second. A big puff of steam covers the cup, then clears to reveal swollen noodles bulging above the rim. The smile drops into a blank stare, and everything holds still for the last two seconds. Smooth, simple hand-drawn 2D animation.</p><p><strong>고르는 기준:</strong> 김이 걷히는 순간 불은 면이 보인다. 마지막 표정이 1초 넘게 멈춰 있다</p><p><strong>기준에 안 맞으면 끝에 덧붙일 문장:</strong> <span lang="en">The character freezes completely after the steam clears.</span></p></div>
+</div>
+<h3>3. Claude에게 마지막 지시</h3>
+<p>고른 장면 세 개를 프로젝트에 올리고 아래 한 줄을 보내면, Claude가 편집 지시표대로 완성본을 만듭니다.</p>
+<p class="prompt">라면 장면 세 개를 올렸어. 짬게임 광고 총기획의 편집 지시표대로 완성본을 만들어 줘.</p>
+</section>
+<section class="band soft">
+<h2>편집 지시표</h2>
+<p class="lead">세로 1080×1920, 초당 30장면, 30초. 노래 박자에 맞추느라 장면마다 1초까지는 늘이거나 줄여도 되지만 전체는 30초로 맞춥니다. 자막은 위쪽 4분의 1에 두고, Flow가 넣은 표시는 가리지 않습니다.</p>
+<table>
+<thead><tr><th scope="col">시간</th><th scope="col">화면</th><th scope="col">자막</th><th scope="col">소리</th><th scope="col">Claude가 얹을 그래픽</th></tr></thead>
+<tbody>
+<tr><td data-l="시간"><span>0~3초</span></td><td data-l="화면"><span>장면 1</span></td><td data-l="자막"><span>컵라면 3분. 뭐 하지?</span></td><td data-l="소리"><span>노래 전주, 물 붓는 소리, 타이머 켜는 소리</span></td><td data-l="Claude가 얹을 그래픽"><span>타이머 3:00</span></td></tr>
+<tr><td data-l="시간"><span>3~8초</span></td><td data-l="화면"><span>골목체전 닭싸움</span></td><td data-l="자막"><span>닭싸움 한 판</span></td><td data-l="소리"><span>노래 1절 첫 줄, 부딪히는 소리</span></td><td data-l="Claude가 얹을 그래픽"><span>없음</span></td></tr>
+<tr><td data-l="시간"><span>8~9초</span></td><td data-l="화면"><span>장면 2의 앞 2초에서 1초</span></td><td data-l="자막"><span>아직 2분</span></td><td data-l="소리"><span>째깍 소리</span></td><td data-l="Claude가 얹을 그래픽"><span>타이머 2:00</span></td></tr>
+<tr><td data-l="시간"><span>9~14초</span></td><td data-l="화면"><span>마구시리즈 축구</span></td><td data-l="자막"><span>슛 한 방</span></td><td data-l="소리"><span>노래 둘째 줄, 슛과 골 소리</span></td><td data-l="Claude가 얹을 그래픽"><span>없음</span></td></tr>
+<tr><td data-l="시간"><span>14~15초</span></td><td data-l="화면"><span>장면 2의 뒤 2초에서 1초</span></td><td data-l="자막"><span>남은 건 1분</span></td><td data-l="소리"><span>손가락 두드리는 소리</span></td><td data-l="Claude가 얹을 그래픽"><span>타이머 1:00</span></td></tr>
+<tr><td data-l="시간"><span>15~20초</span></td><td data-l="화면"><span>퇴근 타이쿤 점심 장사</span></td><td data-l="자막"><span>떡볶이 완판</span></td><td data-l="소리"><span>노래 셋째 줄, 돈 들어오는 소리</span></td><td data-l="Claude가 얹을 그래픽"><span>없음</span></td></tr>
+<tr><td data-l="시간"><span>20~25초</span></td><td data-l="화면"><span>줄다리기, 물풍선 싸움, 뻥차트</span></td><td data-l="자막"><span>한 판만 더!</span></td><td data-l="소리"><span>후렴. 박자마다 장면 바꿈</span></td><td data-l="Claude가 얹을 그래픽"><span>없음</span></td></tr>
+<tr><td data-l="시간"><span>25~28초</span></td><td data-l="화면"><span>장면 3</span></td><td data-l="자막"><span>라면이 불었다</span></td><td data-l="소리"><span>노래가 뚝 끊김. 뚜껑 여는 소리 뒤에 정적</span></td><td data-l="Claude가 얹을 그래픽"><span>없음</span></td></tr>
+<tr><td data-l="시간"><span>28~30초</span></td><td data-l="화면"><span>로고</span></td><td data-l="자막"><span>켜면 바로 첫 판</span></td><td data-l="소리"><span>후렴 마지막 "짬게임" 한 번</span></td><td data-l="Claude가 얹을 그래픽"><span>로고, 주소</span></td></tr>
+</tbody>
+</table>
+</section>
+<section class="band">
 <h2>진행은 세 매듭입니다</h2>
 <p class="lead">드라이 런은 다시 하지 않습니다. 빈 내용으로 끝까지 통과하는 것은 <a href="./dry-run.html">이미 확인</a>했고, 이제는 실제 내용으로 이어 보는 편이 더 많이 알려 줍니다.</p>
 <ol class="steps three">
@@ -136,7 +182,7 @@
 <tbody>
 <tr><td data-l="언제"><span>시작 전</span></td><td data-l="할 일"><span>기본안에서 다른 점 말하기</span></td><td data-l="왜 직접 해야 하나"><span>광고의 방향은 대신 정할 수 없음</span></td></tr>
 <tr><td data-l="언제"><span>매듭 1</span></td><td data-l="할 일"><span>노래 후보를 듣고 고르기, 임시 광고 보고 답하기</span></td><td data-l="왜 직접 해야 하나"><span>Claude는 소리를 들을 수 없음</span></td></tr>
-<tr><td data-l="언제"><span>매듭 2</span></td><td data-l="할 일"><span>제미나이에서 기준 그림, Flow에서 라면 장면을 만들어 내려받기. 이틀에 나눠서</span></td><td data-l="왜 직접 해야 하나"><span>본인 계정으로 로그인해야 함. 지시문은 Claude가 준비</span></td></tr>
+<tr><td data-l="언제"><span>매듭 2</span></td><td data-l="할 일"><span>제미나이에서 기준 그림, Flow에서 라면 장면을 만들어 내려받기. 이틀에 나눠서</span></td><td data-l="왜 직접 해야 하나"><span>본인 계정으로 로그인해야 함. 위의 제작 지시서를 그대로 붙여 넣음</span></td></tr>
 <tr><td data-l="언제"><span>매듭 3</span></td><td data-l="할 일"><span>채널에 올리고 프로필에 짬게임 주소 넣기</span></td><td data-l="왜 직접 해야 하나"><span>본인 계정. <a href="https://support.google.com/youtube/answer/13748639?hl=en">쇼츠의 설명과 댓글에 적은 주소는 눌리지 않음</a></span></td></tr>
 </tbody>
 </table>
