@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>지도 | 기획의 상위 체계</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;700&display=swap">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="top">
+    <nav class="menu" aria-label="기획의 상위 체계">
+      <a href="./" aria-current="page">지도</a>
+      <a href="./sets.html">골라 쓰는 개념</a>
+      <a href="./order.html">순서와 실제 예</a>
+      <a href="./terms.html">이름과 근거</a>
+      <a class="hub" href="../">전체 프로젝트</a>
+    </nav>
+    <div class="title">
+      <h1>지금 하는 고민이 어디쯤인지 찾습니다</h1>
+      <p>가운데가 본론이고, 위는 상위 체계, 아래는 하위 체계, 옆은 축이 다른 것입니다. 지금 드는 생각과 가장 가까운 질문을 누르면 그 자리의 이름과 다음에 갈 곳이 나옵니다.</p>
+    </div>
+  </header>
+  <main>
+<section class="band">
+<div class="finder">
+  <nav class="map" id="map" aria-label="기획의 지도">
+    <div class="spine">
+      <p class="cap">상위 체계 <span>본론을 정하기 전에 위에서 하는 고민</span></p>
+      <a class="node wide" id="m-method" href="#method"><b>방법 세우기 <small>메타 기획</small></b><span>기획은 어떤 순서로 하는 걸까?</span></a>
+      <p class="cut">여기까지 모든 작품에 쓰고, 아래부터 작품 하나를 다룹니다</p>
+      <a class="node wide" id="m-direction" href="#direction"><b>방향 정하기 <small>의도</small></b><span>왜, 무엇을 만들까?</span></a>
+      <a class="node wide" id="m-master" href="#master"><b>총기획</b><span>무엇무엇을 기획해야 하지?</span></a>
+      <p class="cap">본론</p>
+      <div class="pair">
+        <a class="node core" id="m-content" href="#content"><b>콘텐츠 기획</b><span>무엇을 보여 줄까?</span></a>
+        <a class="node " id="m-production" href="#production"><b>제작 기획</b><span>어떻게 만들까?</span></a>
+      </div>
+      <p class="cap">하위 체계 <span>본론을 풀어서 실제로 만드는 일</span></p>
+      <a class="node wide" id="m-detail" href="#detail"><b>세부기획 <small>상세기획</small></b><span>이 부분은 정확히 어떻게?</span></a>
+      <a class="node wide" id="m-making" href="#making"><b>제작</b><span>이제 만들고 고치자</span></a>
+    </div>
+    <div class="axis">
+      <p class="cap">다른 축 <span>얼마나 확인했나</span></p>
+      <a class="node " id="m-dry" href="#dry"><b>절차 확인</b><span>순서가 끊기지 않을까?</span><span class="aka">드라이 런, 워크스루</span></a>
+      <a class="node " id="m-feas" href="#feas"><b>가능성 확인</b><span>정말 될까?</span><span class="aka">PoC, 스파이크, 프로토타입</span></a>
+      <a class="node " id="m-skeleton" href="#skeleton"><b>뼈대 연결</b><span>처음부터 끝까지 이어질까?</span><span class="aka">워킹 스켈레톤, 트레이서 불릿</span></a>
+      <a class="node " id="m-quality" href="#quality"><b>완성도 확인</b><span>이 정도면 좋은가?</span><span class="aka">버티컬 슬라이스</span></a>
+      <a class="node " id="m-release" href="#release"><b>공개와 확장</b><span>사람들이 정말 볼까?</span><span class="aka">MVP, 파일럿, 알파·베타, 정식 출시</span></a>
+    </div>
+    <div class="time">
+      <p class="cap">다른 축 <span>지금은 언제인가</span></p>
+      <a class="node" id="m-timing" href="#timing"><b>시기</b><span>지금 할 일이 맞나?</span><span class="line"><i>개발</i><i>준비</i><i>제작</i><i>후반</i><i>공개</i></span></a>
+    </div>
+  </nav>
+  <div class="places" id="places">
+    <article class="place" id="method" tabindex="-1">
+      <p class="pos">상위 체계. 본론에서 세 칸 위이고, 작품 하나가 아니라 모든 작품에 걸칩니다.</p>
+      <h2>방법 세우기 <small>메타 기획</small></h2>
+      <p>작품이 아니라 <b>기획하는 방법</b>을 정합니다. 한 번 정하면 다음 작품에도 되풀이해 씁니다.</p>
+      <h3>이런 고민이면 여기입니다</h3>
+      <ul class="say"><li>이런 것들을 뭐라고 부르지?</li><li>무엇이 위이고 무엇이 아래지?</li><li>새로 시작할 때마다 처음부터 헤맨다</li></ul>
+      <dl>
+        <div><dt>남길 것</dt><dd>방법론, 기준, 절차, 스킬</dd></div>
+        <div><dt>끝났다는 신호</dt><dd>다른 작품에 대어 봐도 그대로 쓸 수 있습니다.</dd></div>
+      </dl>
+      <h3>여기서 갈 수 있는 곳</h3>
+      <ul class="go">
+        <li><a href="#direction"><b>아래로</b> 방향 정하기</a><span>방법이 한 번 써 볼 만큼 정해졌을 때</span></li>
+        <li><a href="#dry"><b>옆으로</b> 절차 확인</a><span>이 순서가 정말 끊기지 않는지 궁금할 때</span></li>
+      </ul>
+      <dl>
+        <div><dt>실제 예</dt><dd><a href="../Media-Creation/ad-planning.html">성공적인 광고 기획</a>의 세 축과 열두 항목. 어느 광고에나 대어 볼 수 있습니다. 지금 보는 이 자료도 여기에 속합니다.</dd></div>
+        <div><dt>이렇게 부탁하기</dt><dd>"작품 이야기는 빼고, 기획하는 방법만 정리해 줘."</dd></div>
+        <div><dt>함께 볼 개념</dt><dd><a href="./sets.html#method">방법론, 프레임워크, 프로세스, 파이프라인, 기법</a>, <a href="./sets.html#split">계층, 축, 단계, 태그</a></dd></div>
+      </dl>
+    </article>
+    <article class="place" id="direction" tabindex="-1">
+      <p class="pos">상위 체계. 본론에서 두 칸 위입니다.</p>
+      <h2>방향 정하기 <small>의도, 상위 기획</small></h2>
+      <p>왜 만드는지, 누구에게 보여 줄지, 여러 후보 중 무엇에 힘을 쓸지 정합니다.</p>
+      <h3>이런 고민이면 여기입니다</h3>
+      <ul class="say"><li>만들 수는 있는데 왜 만드는지 모르겠다</li><li>여러 개 중에 뭘 먼저 하지?</li><li>하다 보니 처음 생각과 달라졌다</li></ul>
+      <dl>
+        <div><dt>남길 것</dt><dd>의도서 한 장</dd></div>
+        <div><dt>끝났다는 신호</dt><dd>왜, 누구를 위해 만드는지 한 문장으로 말할 수 있습니다.</dd></div>
+      </dl>
+      <h3>여기서 갈 수 있는 곳</h3>
+      <ul class="go">
+        <li><a href="#method"><b>위로</b> 방법 세우기</a><span>고를 기준부터 없을 때</span></li>
+        <li><a href="#master"><b>아래로</b> 총기획</a><span>왜 만드는지 답이 나왔을 때</span></li>
+        <li><a href="#feas"><b>옆으로</b> 가능성 확인</a><span>되는지 몰라서 못 정할 때</span></li>
+      </ul>
+      <dl>
+        <div><dt>실제 예</dt><dd>짬게임 광고는 게임 하나를 알리는 광고에서 짬게임이라는 <b>이름을 알리는 광고</b>로 방향을 바꿨습니다. <a href="../Media-Creation/log.html">과정 기록</a></dd></div>
+        <div><dt>이렇게 부탁하기</dt><dd>"어떻게 만들지는 나중에 보고, 왜 만드는지부터 정하자."</dd></div>
+        <div><dt>함께 볼 개념</dt><dd><a href="./sets.html#goal">비전, 목표, 전략, 전술, 지표</a>, <a href="./sets.html#think">펼치기, 묶기, 순위 매기기, 정하기</a></dd></div>
+      </dl>
+    </article>
+    <article class="place" id="master" tabindex="-1">
+      <p class="pos">상위 체계. 본론 바로 위입니다.</p>
+      <h2>총기획 <small>마스터플랜</small></h2>
+      <p>내용은 정하지 않습니다. 이 작품에 <b>어떤 기획이 필요한지</b> 목록과 순서를 뽑고, 넣을 것과 뺄 것을 가릅니다.</p>
+      <h3>이런 고민이면 여기입니다</h3>
+      <ul class="say"><li>뭐부터 해야 할지 모르겠다</li><li>빠뜨린 게 있을 것 같다</li><li>어디까지 할지 모르겠다</li></ul>
+      <dl>
+        <div><dt>남길 것</dt><dd>기획할 것의 목록, 순서, 범위</dd></div>
+        <div><dt>끝났다는 신호</dt><dd>목록의 모든 항목이 의도와 이어지고, 먼저 할 것이 정해졌습니다.</dd></div>
+      </dl>
+      <h3>여기서 갈 수 있는 곳</h3>
+      <ul class="go">
+        <li><a href="#direction"><b>위로</b> 방향 정하기</a><span>넣을지 뺄지 판단이 안 설 때</span></li>
+        <li><a href="#content"><b>아래로</b> 콘텐츠 기획</a><span>목록이 나와서 내용을 채울 때</span></li>
+        <li><a href="#production"><b>아래로</b> 제작 기획</a><span>만드는 방법을 채울 때</span></li>
+      </ul>
+      <dl>
+        <div><dt>실제 예</dt><dd><a href="../Media-Creation/short-film/">20분 단편 총기획</a>은 기획할 것 열 가지를 뽑고, 작품 내용은 빈칸으로 두었습니다.</dd></div>
+        <div><dt>이렇게 부탁하기</dt><dd>"내용은 채우지 말고, 무엇을 기획해야 하는지 목록부터 뽑아 줘."</dd></div>
+        <div><dt>함께 볼 개념</dt><dd><a href="./sets.html#roadmap">로드맵, 버전, 마일스톤, WBS, 일정</a>, <a href="./sets.html#risk">가정, 제약, 위험, 문제</a></dd></div>
+      </dl>
+    </article>
+    <article class="place" id="content" tabindex="-1">
+      <p class="pos">본론. 이 지도의 가운데입니다.</p>
+      <h2>콘텐츠 기획 <small>본론</small></h2>
+      <p>작품의 <b>내용 자체</b>를 정합니다. 이야기, 인물, 장르, 전할 한 문장입니다. 다른 모든 자리는 이것을 잘 만들려고 있습니다.</p>
+      <h3>이런 고민이면 여기입니다</h3>
+      <ul class="say"><li>이야기가 억지스럽다</li><li>어떤 인물이 나와야 하지?</li><li>이게 재미있나?</li></ul>
+      <dl>
+        <div><dt>남길 것</dt><dd>한 문장, 줄거리, 인물</dd></div>
+        <div><dt>끝났다는 신호</dt><dd>한 문장만 들은 사람이 다음을 궁금해합니다.</dd></div>
+      </dl>
+      <h3>여기서 갈 수 있는 곳</h3>
+      <ul class="go">
+        <li><a href="#direction"><b>위로</b> 방향 정하기</a><span>왜 이 이야기인지 답이 안 나올 때</span></li>
+        <li><a href="#detail"><b>아래로</b> 세부기획</a><span>줄거리가 서서 장면을 풀 때</span></li>
+        <li><a href="#production"><b>옆으로</b> 제작 기획</a><span>만들 수 있는 내용인지, 얼마나 드는지 걸릴 때</span></li>
+        <li><a href="#feas"><b>옆으로</b> 가능성 확인</a><span>재미있는지 작게 보고 싶을 때</span></li>
+      </ul>
+      <dl>
+        <div><dt>실제 예</dt><dd><a href="../Media-Creation/jjamgame-ad.html">짬게임 광고</a>는 설정이 억지스러운 라면 이야기를 접고, 옛날 골목 놀이가 게임으로 바뀌는 이야기로 다시 정했습니다.</dd></div>
+        <div><dt>이렇게 부탁하기</dt><dd>"예산과 도구는 잊고, 무엇을 보여 줄지만 정하자."</dd></div>
+        <div><dt>함께 볼 개념</dt><dd><a href="./sets.html#think">펼치기, 묶기, 순위 매기기, 정하기</a>, <a href="./sets.html#goal">비전, 목표, 전략, 전술, 지표</a></dd></div>
+      </dl>
+    </article>
+    <article class="place" id="production" tabindex="-1">
+      <p class="pos">본론과 같은 높이의 옆자리입니다. 서로 속하지 않고, 나란히 정하며 맞춥니다.</p>
+      <h2>제작 기획 <small>프로덕션 기획</small></h2>
+      <p>예산, 일정, 도구, 작업이 흘러가는 순서(제작 파이프라인), 품질 기준, 권리를 정합니다. 내용이 바뀌어도 대부분 그대로 쓸 수 있습니다.</p>
+      <h3>이런 고민이면 여기입니다</h3>
+      <ul class="say"><li>얼마나 들지?</li><li>어떤 도구를 쓰지?</li><li>며칠이나 걸리지?</li></ul>
+      <dl>
+        <div><dt>남길 것</dt><dd>제작 계획, 예산표, 작업 순서</dd></div>
+        <div><dt>끝났다는 신호</dt><dd>누가 봐도 다음에 할 일과 드는 돈을 압니다.</dd></div>
+      </dl>
+      <h3>여기서 갈 수 있는 곳</h3>
+      <ul class="go">
+        <li><a href="#master"><b>위로</b> 총기획</a><span>예산에 맞춰 무엇을 뺄지 정해야 할 때</span></li>
+        <li><a href="#detail"><b>아래로</b> 세부기획</a><span>정한 방법을 장면마다 적용할 때</span></li>
+        <li><a href="#content"><b>옆으로</b> 콘텐츠 기획</a><span>내용을 바꾸면 쉽게 풀릴 때</span></li>
+        <li><a href="#dry"><b>옆으로</b> 절차 확인</a><span>순서가 끊기지 않는지 볼 때</span></li>
+      </ul>
+      <dl>
+        <div><dt>실제 예</dt><dd>무료 한도로 1분 영상을 열흘에 나눠 만드는 <a href="../Media-Creation/plan.html">제작 계획</a>, 20분 단편의 <a href="../Media-Creation/short-film/budget.html">예산과 요금제</a></dd></div>
+        <div><dt>이렇게 부탁하기</dt><dd>"내용은 빈칸으로 두고, 어떻게 만들지만 정해 줘."</dd></div>
+        <div><dt>함께 볼 개념</dt><dd><a href="./sets.html#method">방법론, 프레임워크, 프로세스, 파이프라인, 기법</a>, <a href="./sets.html#roadmap">로드맵, 버전, 마일스톤, WBS, 일정</a>, <a href="./sets.html#rule">원칙, 표준, 가이드, 템플릿</a></dd></div>
+      </dl>
+    </article>
+    <article class="place" id="detail" tabindex="-1">
+      <p class="pos">하위 체계. 본론에서 한 칸 아래입니다.</p>
+      <h2>세부기획 <small>상세기획</small></h2>
+      <p>콘텐츠와 제작 기획을 <b>부분마다 풀어</b> 그것만 보고 만들 수 있게 적습니다. 대본, 장면표, 컷 목록, 지시문이 여기에 듭니다.</p>
+      <h3>이런 고민이면 여기입니다</h3>
+      <ul class="say"><li>말로는 알겠는데 만들 수가 없다</li><li>이 장면은 어떻게 시작하지?</li><li>읽는 사람마다 다르게 이해한다</li></ul>
+      <dl>
+        <div><dt>남길 것</dt><dd>대본, 장면표, 지시문</dd></div>
+        <div><dt>끝났다는 신호</dt><dd>이 문서만 보고 다른 사람이나 AI가 만들 수 있습니다.</dd></div>
+      </dl>
+      <h3>여기서 갈 수 있는 곳</h3>
+      <ul class="go">
+        <li><a href="#content"><b>위로</b> 콘텐츠 기획</a><span>세부를 고쳐도 계속 어색할 때</span></li>
+        <li><a href="#master"><b>위로</b> 총기획</a><span>목록에 없던 일이 자꾸 생길 때</span></li>
+        <li><a href="#making"><b>아래로</b> 제작</a><span>보고 그대로 만들 수 있을 때</span></li>
+      </ul>
+      <dl>
+        <div><dt>실제 예</dt><dd><a href="../Media-Creation/jjamgame-ad.html">짬게임 광고</a>의 편집 지시표. 노랫말 한 줄마다 어떤 장면이 언제 바뀌는지 적었습니다.</dd></div>
+        <div><dt>이렇게 부탁하기</dt><dd>"이 부분 하나만, 보고 그대로 만들 수 있을 만큼 자세히 적어 줘."</dd></div>
+        <div><dt>함께 볼 개념</dt><dd><a href="./sets.html#doc">브리프, 요구사항, 명세, 설계</a>, <a href="./sets.html#done">품질 기준, 완료 기준, 합격선, 체크리스트</a></dd></div>
+      </dl>
+    </article>
+    <article class="place" id="making" tabindex="-1">
+      <p class="pos">하위 체계. 본론에서 두 칸 아래입니다.</p>
+      <h2>제작 <small>실행</small></h2>
+      <p>정한 대로 만들고, 결과를 기획과 비교해 고칩니다.</p>
+      <h3>이런 고민이면 여기입니다</h3>
+      <ul class="say"><li>결과가 기획과 다르게 나온다</li><li>어디를 고쳐야 하지?</li><li>세 번 고쳤는데도 마음에 안 든다</li></ul>
+      <dl>
+        <div><dt>남길 것</dt><dd>작품, 고친 기록</dd></div>
+        <div><dt>끝났다는 신호</dt><dd>미리 적어 둔 합격선을 넘었습니다.</dd></div>
+      </dl>
+      <h3>여기서 갈 수 있는 곳</h3>
+      <ul class="go">
+        <li><a href="#detail"><b>위로</b> 세부기획</a><span>같은 것을 세 번 고쳐도 안 될 때. 솜씨보다 기획을 봅니다</span></li>
+        <li><a href="#content"><b>위로</b> 콘텐츠 기획</a><span>잘 만들었는데 끌리지 않을 때</span></li>
+        <li><a href="#quality"><b>옆으로</b> 완성도 확인</a><span>이 정도면 좋은지 판단이 안 설 때</span></li>
+      </ul>
+      <dl>
+        <div><dt>실제 예</dt><dd>짬게임 광고 24초. 만들며 통한 방법은 <a href="../Media-Creation/making.html">제작 방법</a>에 모았습니다.</dd></div>
+        <div><dt>이렇게 부탁하기</dt><dd>"기획은 그대로 두고, 이 결과물만 고쳐 줘."</dd></div>
+        <div><dt>함께 볼 개념</dt><dd><a href="./sets.html#done">품질 기준, 완료 기준, 합격선, 체크리스트</a>, <a href="./sets.html#grow">순차, 반복, 점진, 게이트</a></dd></div>
+      </dl>
+    </article>
+    <article class="place" id="dry" tabindex="-1">
+      <p class="pos">다른 축. 정하는 일이 아니라 확인하는 일입니다.</p>
+      <h2>절차 확인 <small>드라이 런, 워크스루</small></h2>
+      <p>내용 없이 <b>빈 값으로</b> 처음부터 끝까지 돌려 봅니다. 잘 만드는지는 보지 않고, 어디서 막히는지만 봅니다.</p>
+      <h3>이런 고민이면 여기입니다</h3>
+      <ul class="say"><li>막상 시작하면 중간에 막힐 것 같다</li><li>내가 할 일이 뭔지 모르겠다</li></ul>
+      <dl>
+        <div><dt>남길 것</dt><dd>막힌 곳의 목록, 고친 순서</dd></div>
+        <div><dt>끝났다는 신호</dt><dd>빈 내용으로 시작부터 끝까지 지나갔습니다.</dd></div>
+      </dl>
+      <h3>여기서 갈 수 있는 곳</h3>
+      <ul class="go">
+        <li><a href="#production"><b>옆으로</b> 제작 기획</a><span>막힌 곳을 고칠 때</span></li>
+        <li><a href="#feas"><b>다음 확인</b> 가능성 확인</a><span>순서는 맞는데 결과물이 나올지 모를 때</span></li>
+      </ul>
+      <dl>
+        <div><dt>실제 예</dt><dd>"장면 1"이라고만 적은 화면으로 여덟 단계를 모두 돌린 <a href="../Media-Creation/dry-run.html">드라이 런</a>. 빠져 있던 "정하기"와 "내보내기"를 찾았습니다.</dd></div>
+        <div><dt>이렇게 부탁하기</dt><dd>"내용은 비워 두고, 순서가 끝까지 이어지는지만 돌려 봐 줘."</dd></div>
+        <div><dt>함께 볼 개념</dt><dd><a href="./sets.html#test">드라이 런, PoC, 프로토타입, 워킹 스켈레톤, 버티컬 슬라이스, MVP, 파일럿</a></dd></div>
+      </dl>
+    </article>
+    <article class="place" id="feas" tabindex="-1">
+      <p class="pos">다른 축. 정하는 일이 아니라 확인하는 일입니다.</p>
+      <h2>가능성 확인 <small>PoC, 스파이크, 프로토타입</small></h2>
+      <p>가장 <b>불확실한 것 하나</b>만 골라 작게 만들어 봅니다. 여기서 만든 것은 버려도 됩니다.</p>
+      <h3>이런 고민이면 여기입니다</h3>
+      <ul class="say"><li>이 도구로 정말 되나?</li><li>안 되면 여태 한 기획이 다 헛일이다</li></ul>
+      <dl>
+        <div><dt>남길 것</dt><dd>된다, 안 된다의 근거</dd></div>
+        <div><dt>끝났다는 신호</dt><dd>되는 것과 안 되는 것을 직접 본 결과로 말할 수 있습니다.</dd></div>
+      </dl>
+      <h3>여기서 갈 수 있는 곳</h3>
+      <ul class="go">
+        <li><a href="#direction"><b>옆으로</b> 방향 정하기</a><span>안 되는 것으로 나왔을 때</span></li>
+        <li><a href="#production"><b>옆으로</b> 제작 기획</a><span>다른 방법이면 될 것 같을 때</span></li>
+        <li><a href="#skeleton"><b>다음 확인</b> 뼈대 연결</a><span>하나하나는 되는데 이어질지 모를 때</span></li>
+      </ul>
+      <dl>
+        <div><dt>실제 예</dt><dd>무엇을 만들지 정하기 전에 그림, 음악, 목소리, 자막으로 만든 <a href="../Media-Creation/">22초 시험 영상</a></dd></div>
+        <div><dt>이렇게 부탁하기</dt><dd>"가장 불안한 것 하나만 골라서 작게 시험해 줘."</dd></div>
+        <div><dt>함께 볼 개념</dt><dd><a href="./sets.html#test">드라이 런, PoC, 프로토타입, 워킹 스켈레톤, 버티컬 슬라이스, MVP, 파일럿</a>, <a href="./sets.html#risk">가정, 제약, 위험, 문제</a></dd></div>
+      </dl>
+    </article>
+    <article class="place" id="skeleton" tabindex="-1">
+      <p class="pos">다른 축. 정하는 일이 아니라 확인하는 일입니다.</p>
+      <h2>뼈대 연결 <small>워킹 스켈레톤, 트레이서 불릿</small></h2>
+      <p>실제 재료로 처음부터 끝까지 <b>가장 얇게</b> 잇습니다. 프로토타입과 달리 버리지 않고 여기에 살을 붙입니다.</p>
+      <h3>이런 고민이면 여기입니다</h3>
+      <ul class="say"><li>부분은 다 되는데 하나로 안 이어진다</li><li>끝까지 가 본 적이 없다</li></ul>
+      <dl>
+        <div><dt>남길 것</dt><dd>엉성하지만 끝까지 가는 작품</dd></div>
+        <div><dt>끝났다는 신호</dt><dd>처음부터 끝까지 멈추지 않고 볼 수 있습니다.</dd></div>
+      </dl>
+      <h3>여기서 갈 수 있는 곳</h3>
+      <ul class="go">
+        <li><a href="#content"><b>옆으로</b> 콘텐츠 기획</a><span>이어 보니 이야기가 처질 때</span></li>
+        <li><a href="#quality"><b>다음 확인</b> 완성도 확인</a><span>이어지는데 완성품이 어떨지 모를 때</span></li>
+      </ul>
+      <dl>
+        <div><dt>실제 예</dt><dd><a href="../Media-Creation/jjamgame-ad.html">짬게임 광고</a>의 첫 매듭. 노래, 시안 그림, 실제 게임 화면으로 24초를 먼저 이었습니다.</dd></div>
+        <div><dt>이렇게 부탁하기</dt><dd>"엉성해도 되니 처음부터 끝까지 먼저 이어 줘."</dd></div>
+        <div><dt>함께 볼 개념</dt><dd><a href="./sets.html#test">드라이 런, PoC, 프로토타입, 워킹 스켈레톤, 버티컬 슬라이스, MVP, 파일럿</a>, <a href="./sets.html#grow">순차, 반복, 점진, 게이트</a></dd></div>
+      </dl>
+    </article>
+    <article class="place" id="quality" tabindex="-1">
+      <p class="pos">다른 축. 정하는 일이 아니라 확인하는 일입니다.</p>
+      <h2>완성도 확인 <small>버티컬 슬라이스</small></h2>
+      <p><b>한 구간만</b> 완성품 수준으로 만들어 봅니다. 전체를 만들기 전에 품질, 드는 시간, 드는 돈을 실제 값으로 압니다.</p>
+      <h3>이런 고민이면 여기입니다</h3>
+      <ul class="say"><li>완성되면 어떤 모습일지 모르겠다</li><li>이 품질로 끝까지 갈 수 있나?</li></ul>
+      <dl>
+        <div><dt>남길 것</dt><dd>완성 견본 한 구간, 실제로 든 값</dd></div>
+        <div><dt>끝났다는 신호</dt><dd>견본을 보고 "이대로 끝까지 가자"고 답했습니다.</dd></div>
+      </dl>
+      <h3>여기서 갈 수 있는 곳</h3>
+      <ul class="go">
+        <li><a href="#production"><b>옆으로</b> 제작 기획</a><span>시간이나 돈이 너무 들 때</span></li>
+        <li><a href="#release"><b>다음 확인</b> 공개와 확장</a><span>견본이 마음에 들어 끝까지 만들었을 때</span></li>
+      </ul>
+      <dl>
+        <div><dt>실제 예</dt><dd><a href="../Media-Creation/short-film/budget.html">20분 단편 기획</a>은 결제한 뒤 첫 이틀에 본편의 한 장면을 1분만 만들게 합니다.</dd></div>
+        <div><dt>이렇게 부탁하기</dt><dd>"한 구간만 완성품 수준으로 만들어서 보여 줘."</dd></div>
+        <div><dt>함께 볼 개념</dt><dd><a href="./sets.html#done">품질 기준, 완료 기준, 합격선, 체크리스트</a>, <a href="./sets.html#test">드라이 런, PoC, 프로토타입, 워킹 스켈레톤, 버티컬 슬라이스, MVP, 파일럿</a></dd></div>
+      </dl>
+    </article>
+    <article class="place" id="release" tabindex="-1">
+      <p class="pos">다른 축. 정하는 일이 아니라 확인하는 일입니다.</p>
+      <h2>공개와 확장 <small>MVP, 파일럿, 알파·베타, 정식 출시</small></h2>
+      <p>작게 열어 반응을 보고, 괜찮으면 넓힙니다. 만든 사람은 알 수 없고 <b>본 사람만</b> 답할 수 있습니다.</p>
+      <h3>이런 고민이면 여기입니다</h3>
+      <ul class="say"><li>내 눈에는 좋은데 남들도 그럴까?</li><li>올렸는데 아무도 안 본다</li></ul>
+      <dl>
+        <div><dt>남길 것</dt><dd>미리 정한 숫자의 결과, 다음에 할 것</dd></div>
+        <div><dt>끝났다는 신호</dt><dd>공개 전에 적어 둔 숫자와 실제를 비교했습니다.</dd></div>
+      </dl>
+      <h3>여기서 갈 수 있는 곳</h3>
+      <ul class="go">
+        <li><a href="#content"><b>옆으로</b> 콘텐츠 기획</a><span>보기는 하는데 끝까지 안 볼 때</span></li>
+        <li><a href="#direction"><b>옆으로</b> 방향 정하기</a><span>볼 사람을 잘못 골랐을 때</span></li>
+        <li><a href="#method"><b>옆으로</b> 방법 세우기</a><span>배운 것을 다음 작품에도 쓰고 싶을 때</span></li>
+      </ul>
+      <dl>
+        <div><dt>실제 예</dt><dd>짬게임 광고는 공개하기 전에 7일 뒤 볼 <a href="../Media-Creation/jjamgame-ad.html">숫자 세 개</a>를 정해 두었습니다.</dd></div>
+        <div><dt>이렇게 부탁하기</dt><dd>"무엇을 보고 잘됐다고 할지, 올리기 전에 숫자부터 정하자."</dd></div>
+        <div><dt>함께 볼 개념</dt><dd><a href="./sets.html#test">드라이 런, PoC, 프로토타입, 워킹 스켈레톤, 버티컬 슬라이스, MVP, 파일럿</a>, <a href="./sets.html#done">품질 기준, 완료 기준, 합격선, 체크리스트</a></dd></div>
+      </dl>
+    </article>
+    <article class="place" id="timing" tabindex="-1">
+      <p class="pos">다른 축. 무엇을 정하는지와 상관없이 때를 봅니다.</p>
+      <h2>시기 <small>개발, 준비, 제작, 후반, 공개</small></h2>
+      <p>영화에서 온 다섯 시기입니다. 시기가 바뀌는 문턱마다 <b>시작, 고치기, 미루기, 멈추기</b> 가운데 하나를 고릅니다. 이런 관리 방식을 스테이지 게이트라고 합니다.</p>
+      <h3>이런 고민이면 여기입니다</h3>
+      <ul class="say"><li>벌써 이걸 해도 되나?</li><li>언제 제작에 들어가지?</li><li>그만둬야 하나?</li></ul>
+      <dl>
+        <div><dt>남길 것</dt><dd>넘어갈지의 답과 이유</dd></div>
+        <div><dt>끝났다는 신호</dt><dd>지금 시기에 끝낼 것이 끝났고, 넘어가기로 직접 정했습니다.</dd></div>
+      </dl>
+      <h3>여기서 갈 수 있는 곳</h3>
+      <ul class="go">
+        <li><a href="#feas"><b>옆으로</b> 가능성 확인</a><span>넘어갈 근거가 모자랄 때</span></li>
+        <li><a href="#master"><b>옆으로</b> 총기획</a><span>먼저 끝낼 것이 무엇인지 모를 때</span></li>
+      </ul>
+      <dl>
+        <div><dt>실제 예</dt><dd>20분 단편 기획은 1분 시험과 20분 임시 영상을 통과하기 전에는 결제하지 않습니다. 결제가 제작으로 넘어가는 문턱입니다.</dd></div>
+        <div><dt>이렇게 부탁하기</dt><dd>"지금 제작에 들어가도 되는지, 모자란 것이 있으면 무엇인지 알려 줘."</dd></div>
+        <div><dt>함께 볼 개념</dt><dd><a href="./sets.html#roadmap">로드맵, 버전, 마일스톤, WBS, 일정</a>, <a href="./sets.html#grow">순차, 반복, 점진, 게이트</a></dd></div>
+      </dl>
+    </article>
+    <p class="tools"><a href="#map" class="back">지도로 돌아가기</a> <button type="button" id="all" hidden>열세 자리 모두 펼치기</button></p>
+  </div>
+</div>
+</section>
+<section class="band soft">
+<h2>지도 없이 스스로 찾는 세 질문</h2>
+<p class="lead">고민이 생기면 차례로 물어봅니다. 세 번이면 자리가 나옵니다.</p>
+<ol class="ask">
+  <li><h3>이 작품에 대한 고민인가?</h3><p>다음 작품에서도 똑같이 할 고민이면 <a href="#method">방법 세우기</a>입니다. 이 작품만의 고민이면 다음 질문으로 갑니다.</p></li>
+  <li><h3>정하려는 건가, 확인하려는 건가?</h3><p>"뭘로 하지?"는 정하는 일이고 "이게 맞나?"는 확인하는 일입니다. 확인이면 지도의 오른쪽, "지금 해도 되나?"면 맨 아래 <a href="#timing">시기</a>입니다.</p></li>
+  <li><h3>정한다면 얼마나 넓은가? 확인한다면 무엇이 불안한가?</h3><p>정하는 일은 넓은 순서로 <a href="#direction">왜</a>, <a href="#master">무엇무엇을</a>, <a href="#content">내용</a>이나 <a href="#production">방법</a>, <a href="#detail">한 부분</a>, <a href="#making">결과물</a>입니다. 확인하는 일은 <a href="#dry">순서</a>, <a href="#feas">가능성</a>, <a href="#skeleton">이어짐</a>, <a href="#quality">품질</a>, <a href="#release">반응</a>입니다.</p></li>
+</ol>
+</section>
+<section class="band">
+<h2>위, 아래, 옆은 무엇이 다른가</h2>
+<div class="cols">
+  <div><h3>위로 가면 "왜"에 답합니다</h3><p>지금 하는 일의 이유나 기준을 찾습니다. 아래에서 아무리 고쳐도 풀리지 않는 문제는 대개 위에 답이 있습니다.</p></div>
+  <div><h3>아래로 가면 "어떻게"에 답합니다</h3><p>정한 것을 더 작고 구체적으로 풉니다. 위에서 생각만 길어지면 한 칸 내려가 써 봅니다.</p></div>
+  <div><h3>옆으로 가면 다른 질문에 답합니다</h3><p>같은 작품을 두고 묻는 것만 바꿉니다. 내용을 정하다가 되는지 확인하러 가는 것이 옆으로 가는 일입니다.</p></div>
+</div>
+<h3 class="gap">새로운 말을 만났을 때 어디에 놓을지 정하는 법</h3>
+<table>
+  <thead><tr><th scope="col">이렇게 말해 본다</th><th scope="col">말이 되면</th><th scope="col">예</th></tr></thead>
+  <tbody>
+    <tr><td data-l="이렇게 말해 본다"><span>A는 B의 한 종류다, 또는 한 부분이다</span></td><td data-l="말이 되면"><span><b>상하 관계.</b> A를 B 아래에 놓습니다</span></td><td data-l="예"><span>제작 파이프라인은 제작 기획의 한 부분이다</span></td></tr>
+    <tr><td data-l="이렇게 말해 본다"><span>A를 다 정해야 B의 목록이 나온다</span></td><td data-l="말이 되면"><span><b>위아래 순서.</b> A를 B 위에 놓습니다</span></td><td data-l="예"><span>방향을 정해야 총기획의 목록이 나온다</span></td></tr>
+    <tr><td data-l="이렇게 말해 본다"><span>둘 다 안 되고, 같은 작품에 A도 묻고 B도 물을 수 있다</span></td><td data-l="말이 되면"><span><b>서로 다른 축.</b> A와 B를 옆으로 놓습니다</span></td><td data-l="예"><span>드라이 런은 콘텐츠 기획의 종류가 아니다. 단편 하나에 둘 다 물을 수 있다</span></td></tr>
+  </tbody>
+</table>
+<p class="after">축은 서로 속하지 않지만 자주 만나는 짝은 있습니다. 가능성 확인은 준비 시기에, 공개와 확장은 공개 시기에 주로 합니다.</p>
+</section>
+<section class="band soft">
+<h2>본론이 이야기가 아닐 때도 같은 지도를 씁니다</h2>
+<p class="lead">가운데 칸에 들어가는 것만 바뀌고 위, 아래, 옆은 그대로입니다.</p>
+<table>
+  <thead><tr><th scope="col">만드는 것</th><th scope="col">본론</th></tr></thead>
+  <tbody>
+    <tr><td data-l="만드는 것"><span>영상, 음악</span></td><td data-l="본론"><span>이야기, 인물, 가사, 전할 한 문장</span></td></tr>
+    <tr><td data-l="만드는 것"><span>게임</span></td><td data-l="본론"><span>재미의 핵심. 무엇을 하고 싶게 만드는가</span></td></tr>
+    <tr><td data-l="만드는 것"><span>광고</span></td><td data-l="본론"><span>보는 사람에게 남길 한 문장과 이야기</span></td></tr>
+    <tr><td data-l="만드는 것"><span>홈페이지, 앱, 서비스</span></td><td data-l="본론"><span>쓰는 사람이 이루게 될 일 하나</span></td></tr>
+  </tbody>
+</table>
+</section>
+  </main>
+  <footer class="band"><p>2026년 12월 29일 기준. 큰 단위로 모아서 업데이트합니다.</p></footer>
+  <script>
+    // 고른 자리만 보여 주고 지도에 현재 위치를 표시한다. 스크립트가 없으면 모든 자리가 펼쳐져 있다.
+    const places = [...document.querySelectorAll('.place')], box = document.getElementById('places'), all = document.getElementById('all')
+    const show = (id, move) => {
+      const on = places.find(p => p.id === id)
+      if (!on) return
+      places.forEach(p => p.classList.toggle('on', p === on))
+      document.querySelectorAll('.map .node').forEach(n => n.hash === '#' + id ? n.setAttribute('aria-current', 'location') : n.removeAttribute('aria-current'))
+      if (move) { on.scrollIntoView(); on.focus({ preventScroll: true }) }
+    }
+    box.classList.add('one')
+    all.hidden = false
+    all.onclick = () => { all.textContent = box.classList.toggle('one') ? '열세 자리 모두 펼치기' : '고른 자리만 보기' }
+    addEventListener('hashchange', () => show(location.hash.slice(1), true))
+    show('content')
+    if (location.hash) show(location.hash.slice(1), true)
+  </script>
+</body>
+</html>
