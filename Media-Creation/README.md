@@ -9,6 +9,7 @@ AI를 활용한 영상·음악 창작의 기획과 진행 과정을 웹으로 �
 | `ad-planning.html` | 성공적인 광고 기획. 어느 광고에나 쓰는 세 축, 열두 항목, 검증 방법 |
 | `jjamgame-ad.html` | 짬게임 광고 총기획 최종본. 고칠 것은 여기에 바로 반영 |
 | `jjamgame-ad-v2.html` | 예전 주소로 들어온 사람을 최종본으로 보냄 |
+| `short-film/` | Kling 20분 단편 총기획과 세부기획. 원본은 `kling-short-film-plan.md` 하나이고, 고친 뒤 `python3 build.py`를 실행하면 웹 쪽이 다시 만들어짐 |
 | `plan.html` | 도구 조건과 한도, 1분 영상 10일 계획, 유료가 필요한 경우와 Kling 요금 |
 | `making.html` | 제작 방법. 그림, 움직임, 이야기, 노래, 목소리, 발음에서 통한 것과 통하지 않은 것 |
 | `workflow.html` | 진행 순서, 여러 플랫폼을 섞어 쓰는 방법 |
