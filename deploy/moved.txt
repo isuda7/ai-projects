@@ -1,0 +1,23 @@
+# 옛 주소  새 주소. 폴더는 /로 끝내면 그 안의 모든 주소가 함께 옮겨진다.
+/VC-Convention-V2/ /Prompt-Convention/structure/
+/VC-Prompt/ /Prompt-Convention/guide/
+/ai-training-landing/ /Prompt-Convention/ai-training/
+/VC-Convention/ /Coding-Convention/vibe-coding/
+/Python-Convention/ /Coding-Convention/python/
+/Backend-Convention/ /Coding-Convention/backend/
+/Backend-Demo/ /Coding-Convention/backend-demo/
+/VC-Original-HTML/ /Coding-Convention/design-html/
+/VC-Original/ /Coding-Convention/design-react/
+/AI-Monetization/ /Business/monetization/
+/xPrivacy-Promotion/ /Business/xprivacy-promotion/
+/xPrivacy-Script/ /Business/xprivacy-script/
+/Media-Creation/short-film/ /Media-Creation/works/short-film/
+/Media-Creation/template/ /Media-Creation/method/template/
+/Media-Creation/jjamgame-ad.html /Media-Creation/works/jjamgame-ad.html
+/Media-Creation/jjamgame-ad-v2.html /Media-Creation/works/jjamgame-ad.html
+/Media-Creation/ad-planning.html /Media-Creation/method/ad-planning.html
+/Media-Creation/workflow.html /Media-Creation/method/workflow.html
+/Media-Creation/plan.html /Media-Creation/method/plan.html
+/Media-Creation/making.html /Media-Creation/method/making.html
+/Media-Creation/tools.html /Media-Creation/method/tools.html
+/Media-Creation/dry-run.html /Media-Creation/method/dry-run.html

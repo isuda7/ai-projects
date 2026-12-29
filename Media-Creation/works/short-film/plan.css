@@ -1,0 +1,23 @@
+/* Kling 단편 기획에서만 쓰는 모양. 나머지는 ../../style.css를 따른다. */
+.flowtext { display: grid; gap: 20px; }
+.flowtext > * { min-width: 0; }
+.num { padding-left: 1.6em; }
+.num li::marker { font-weight: 700; color: var(--red); }
+code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .92em; }
+.code { position: relative; border: 1px solid var(--line); background: var(--bg); }
+.code pre { margin: 0; padding: 52px 18px 18px; white-space: pre-wrap; overflow-wrap: anywhere; font: 14px/1.7 ui-monospace, Menlo, Consolas, 'Apple SD Gothic Neo', monospace; }
+.copy { position: absolute; top: 0; right: 0; min-height: 44px; padding: 0 16px; border: 0; background: none; color: var(--red); font: 700 14px/1 inherit; font-family: inherit; cursor: pointer; }
+
+.calc { display: grid; gap: 16px; padding: 20px; border: 2px solid var(--ink); background: var(--bg); }
+.fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; align-items: end; }
+.calc label { font-size: 14px; }
+.calc input[type=number] { display: block; width: 100%; min-height: 44px; margin-top: 4px; padding: 0 10px; border: 1px solid var(--mute); border-radius: 0; background: var(--bg); color: var(--ink); font: inherit; font-size: 16px; }
+.check { display: flex; align-items: center; gap: 10px; min-height: 44px; }
+.check input { width: 20px; height: 20px; accent-color: var(--red); }
+.calc output { font-size: 18px; font-weight: 700; }
+
+.around p { display: flex; flex-wrap: wrap; gap: 8px 32px; max-width: none; }
+.around a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 760px) { .empty { display: none; } }
+.around { padding-block: 28px 0; }
+@media (max-width: 760px) { td { column-gap: 12px; } }
