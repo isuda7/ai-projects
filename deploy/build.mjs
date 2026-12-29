@@ -86,4 +86,5 @@ for (const file of await readdir(out, { recursive: true })) {
 
 // 검색엔진 제외. 새로 추가되는 페이지와 파일에도 모두 적용된다.
 // robots.txt로 크롤링을 막으면 검색엔진이 이 헤더를 읽지 못하므로 만들지 않는다.
-await writeFile(path.join(out, '_headers'), '/*\n  X-Robots-Tag: noindex, nofollow\n')
+// md 파일은 글자 형식을 알려 주지 않으면 브라우저에서 한글이 깨진다.
+await writeFile(path.join(out, '_headers'), '/*\n  X-Robots-Tag: noindex, nofollow\n/*.md\n  ! Content-Type\n  Content-Type: text/plain; charset=utf-8\n')
