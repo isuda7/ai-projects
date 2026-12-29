@@ -2,7 +2,9 @@
 **/dist/*
 .DS_Store
 *.js
-Backend-Demo/backend/.dev.vars
-/Backend-Demo/backend/.wrangler
+# 폴더를 옮긴 뒤 예전 자리에 남은 비밀 값도 올라가지 않게 위치와 상관없이 막는다.
+**/.dev.vars
+/Backend-Demo/
+/Coding-Convention/backend-demo/backend/.wrangler
 /.site
 /.wrangler

@@ -1,6 +1,6 @@
 // 파일과 일치하지 않는 요청만 여기로 온다. 파일 응답의 헤더는 _headers가 붙인다.
 const NOINDEX = { 'X-Robots-Tag': 'noindex, nofollow' }
-const REACT_APP = '/VC-Original/'
+const REACT_APP = '/Coding-Convention/design-react/'
 
 // 정적 파일 서버는 Range 요청에도 파일 전체를 보낸다. Safari는 일부만 받아야 영상과 음악을 재생한다.
 async function serveMedia(request, env) {

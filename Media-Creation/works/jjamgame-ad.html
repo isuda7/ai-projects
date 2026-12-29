@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>짬게임 광고 총기획 최종본 | AI 영상·음악 창작</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;700&display=swap">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .num { color: var(--red); font-weight: 700; margin-right: 4px; }
+    .items { display: grid; gap: 40px; }
+    .items article { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 10px 40px; border-top: 2px solid var(--ink); padding-top: 18px; }
+    .items h3 { font-size: 22px; }
+    .who p { margin-top: 6px; font-weight: 700; }
+    .items table { margin-top: 12px; }
+    .gap { margin: 36px 0 10px; }
+    .pairs { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 24px; }
+    .pairs h3 { margin: 14px 0 6px; }
+    .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+    .duo img, .shots img { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 6px; }
+    .lyrics { white-space: pre-line; font-size: 18px; line-height: 1.8; }
+    .orders h4 { margin: 0; font-size: 18px; }
+    .shots { list-style: none; padding: 0; margin-top: 24px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 40px; }
+    .shots li { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 18px; align-items: start; }
+    .shots p + p { margin-top: 8px; }
+    .prompt { margin-top: 8px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); font-size: 15px; line-height: 1.6; user-select: all; -webkit-user-select: all; }
+    #a1, #a2, #a3 { scroll-margin-top: 16px; }
+    @media (max-width: 1100px) { .pairs { grid-template-columns: repeat(2, minmax(0, 1fr)); } .shots { grid-template-columns: minmax(0, 1fr); } }
+    @media (max-width: 900px) { .items article { grid-template-columns: minmax(0, 1fr); } }
+    @media (max-width: 560px) { .pairs { grid-template-columns: minmax(0, 1fr); } .shots li { grid-template-columns: 96px minmax(0, 1fr); } }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <nav class="menu" aria-label="AI 영상·음악 창작">
+      <a href="../">현재 상태</a>
+      <details class="more">
+        <summary>방법</summary>
+        <div>
+          <a href="../method/ad-planning.html">광고 기획 기준<small>세 축과 열두 항목</small></a>
+          <a href="../method/workflow.html">진행 방법<small>만드는 순서와 운영 방식</small></a>
+          <a href="../method/plan.html">제작 계획<small>일정, 한도, 비용</small></a>
+          <a href="../method/tools.html">도구와 규칙<small>이용 조건과 권리</small></a>
+          <a href="../method/making.html">제작 방법<small>해 보고 통한 요령</small></a>
+          <a href="../method/dry-run.html">드라이 런<small>절차 확인과 내가 할 일</small></a>
+        </div>
+      </details>
+      <details class="more">
+        <summary class="on">작품: 짬게임 광고</summary>
+        <div>
+          <a href="../works/jjamgame-ad.html" aria-current="page">짬게임 광고<small>24초 브랜드 광고</small></a>
+          <a href="../works/short-film/">Kling 20분 단편<small>총기획과 세부기획</small></a>
+        </div>
+      </details>
+      <a href="../log.html">과정 기록</a>
+      <a class="hub" href="../../">컨벤션 홈</a>
+    </nav>
+    <div class="title">
+      <h1>짬게임 광고 총기획 최종본: "짬!" 하면 골목이 게임이 된다</h1>
+      <p>짬게임 대표 브랜드 광고 한 편을 만드는 데 필요한 것을 모두 정했습니다. 세로 24초이고, 이 문서만 보고 만들면 됩니다.</p>
+    </div>
+  </header>
+  <main>
+<section class="band">
+<h2>한눈에 보기</h2>
+<p class="lead">옛날 골목에서 닭싸움을 하던 친구들이 "짬!" 소리에 게임 캐릭터로 바뀝니다. 설명은 하지 않습니다. 짬송 한 곡과 네 번의 변신으로 "짬게임"이라는 이름만 남깁니다.</p>
+<table>
+<thead><tr><th scope="col">정한 것</th><th scope="col">내용</th></tr></thead>
+<tbody>
+<tr><td data-l="정한 것"><span>무엇을 알리나</span></td><td data-l="내용"><span>게임 하나가 아니라 짬게임이라는 이름. 짬게임 대표 브랜드 광고</span></td></tr>
+<tr><td data-l="정한 것"><span>남길 한 문장</span></td><td data-l="내용"><span>짬이 나면, 짬게임</span></td></tr>
+<tr><td data-l="정한 것"><span>보고 할 행동</span></td><td data-l="내용"><span>프로필 링크를 눌러 아무 게임이나 한 판</span></td></tr>
+<tr><td data-l="정한 것"><span>네 가지 재료</span></td><td data-l="내용"><span>짬송, 옛날 골목 현실 장면, 게임 캐릭터로 바뀌는 전환, 요즘 숏폼의 빠른 진행</span></td></tr>
+<tr><td data-l="정한 것"><span>나오는 게임</span></td><td data-l="내용"><span>골목체전, 마구시리즈, 퇴근 타이쿤, 짬머니 뻥차트</span></td></tr>
+<tr><td data-l="정한 것"><span>규격</span></td><td data-l="내용"><span>세로 1080×1920, 24초. 유튜브 쇼츠 먼저, 인스타그램 릴스에도</span></td></tr>
+<tr><td data-l="정한 것"><span>비용</span></td><td data-l="내용"><span>새로 결제할 것 없음</span></td></tr>
+</tbody>
+</table>
+<p class="after">아래는 <a href="../method/ad-planning.html">성공적인 광고 기획</a>의 세 축과 열두 항목 순서입니다.</p>
+</section>
+<section class="band soft">
+<h2>골목 놀이와 게임의 짝</h2>
+<p class="lead">골목에서 하던 일이 짬게임 안에 그대로 있습니다. 그래서 억지로 만든 상황 없이, 같은 동작이 현실에서 게임으로 이어집니다.</p>
+<ol class="pairs">
+<li><div class="duo"><img src="../media/ad-dak-real.webp" alt="골목에서 무릎을 부딪치며 닭싸움을 하는 두 친구"><img src="../media/ad-dak-game.webp" alt="골목체전 닭싸움 화면"></div><h3>닭싸움이 골목체전으로</h3><p>무릎이 부딪치는 순간에 바뀝니다. 노란 티셔츠와 파란 머리띠가 그대로 이어집니다.</p></li>
+<li><div class="duo"><img src="../media/ad-kick-real.webp" alt="골목 담벼락에 공을 차는 사람"><img src="../media/ad-kick-game.webp" alt="마구시리즈 축구 화면"></div><h3>담벼락 공차기가 마구시리즈로</h3><p>공이 담벼락에 맞는 순간에 바뀝니다. 담벼락으로 가던 공이 골대로 날아갑니다.</p></li>
+<li><div class="duo"><img src="../media/ad-ddeok-real.webp" alt="골목 떡볶이 수레 앞에 선 사람"><img src="../media/ad-ddeok-game.webp" alt="퇴근 타이쿤 화면"></div><h3>떡볶이 수레가 퇴근 타이쿤으로</h3><p>줄무늬 천막이 같은 자리에서 게임 속 포장마차가 됩니다.</p></li>
+<li><div class="duo"><img src="../media/ad-pop-real.webp" alt="뻥튀기 기계에서 흰 김이 터지는 장면"><img src="../media/ad-pop-game.webp" alt="짬머니 뻥차트 화면"></div><h3>뻥튀기가 뻥차트로</h3><p>"뻥이요!" 하고 터지는 흰 김 속에서 차트가 튀어나옵니다.</p></li>
+</ol>
+<p class="after small">왼쪽은 구도와 분위기를 정하려고 AI로 만든 시안이고, 오른쪽은 실제 게임을 녹화한 화면입니다.</p>
+</section>
+<section class="band">
+<h2 id="a1">축 1. 멈춘다</h2>
+<div class="items">
+<article id="p1"><div class="who"><h3><span class="num">1</span> 순간</h3><p>쉬는 틈에 쇼츠를 넘기는 사람</p></div><div><ul class="list"><li><strong>누구:</strong> 할 일 사이에 몇 분이 비면 휴대폰부터 켜는 사람. 골목 놀이를 해 본 세대와, 요즘 그 놀이를 다시 하는 20대가 함께 들어온다.</li><li><strong>속말:</strong> "어, 저거 나도 했는데."</li><li><strong>지금 통하는 까닭:</strong> 어른이 되어 골목 놀이를 다시 하는 유행이 있다. <a href="https://www.newsis.com/view/NISX20251224_0003453890">경찰과 도둑 모임</a>은 100명 규모가 일찍 마감되고 후기 영상이 300만 회 넘게 조회되었다고 보도되었다. 그래서 어른들이 골목에서 닭싸움을 해도 어색하지 않다.</li></ul></div></article><article id="p2"><div class="who"><h3><span class="num">2</span> 첫 장면</h3><p>골목에서 닭싸움하는 두 친구</p></div><div><ul class="list"><li><strong>화면:</strong> 노을이 든 옛날 골목. 한 발로 뛰던 둘이 이미 부딪치기 직전이다. 앞 설명이나 로고 없이 바로 시작한다.</li><li><strong>소리:</strong> 첫 박자부터 노래. "골목길에 닭싸움!"</li><li><strong>2초 뒤:</strong> 무릎이 부딪치는 순간 "짬!" 글자가 터지고 캐릭터로 바뀐다. 진짜 영상인 줄 알았는데 게임이 되는 것이 이 광고의 손을 멈추게 하는 장면이다.</li><li><strong>비교할 다른 첫 장면:</strong> 뻥튀기가 터지는 장면으로 시작하는 안. 노래의 줄 순서만 바꾼다.</li></ul></div></article><article id="p3"><div class="who"><h3><span class="num">3</span> 붙잡는 흐름</h3><p>다음에는 뭐가 뭘로 바뀔까</p></div><div><ul class="list"><li><strong>쌓는 법:</strong> 현실, "짬!", 게임이 네 번 반복된다. 두 번째부터는 보는 사람이 다음 변신을 미리 짐작하며 기다린다.</li><li><strong>점점 빨라진다:</strong> 후렴에서는 현실과 게임이 박자마다 섞이고, 화면에 나오는 사람이 점점 늘어난다.</li><li><strong>끝에 주는 것:</strong> 골목체전과 마구시리즈의 캐릭터가 한 골목에 모여 같이 춤춘다. 쇼츠는 끝나면 처음으로 돌아가므로 골목 장면으로 자연스럽게 이어진다.</li></ul></div></article><article id="p4"><div class="who"><h3><span class="num">4</span> 만나는 곳</h3><p>유튜브 쇼츠 먼저, 인스타그램 릴스에 한 번 더</p></div><div><ul class="list"><li><strong>규격:</strong> 세로 1080×1920, 24초, 초당 30장면.</li><li><strong>글자 자리:</strong> 위쪽 3분의 1. 오른쪽 단추와 아래쪽 설명이 덮는 곳은 비운다. 편집할 때 구글의 <a href="https://services.google.com/fh/files/helpcenter/ytadsafezones.pdf">안전 영역 그림</a>을 얹어 확인한다.</li><li><strong>소리를 끄고 보는 사람:</strong> 큰 "짬!" 글자와 마지막 이름만으로 뜻이 통한다. 노랫말 자막은 넣지 않는다.</li><li><strong>아무도 보지 않으면:</strong> 일주일 조회가 500번보다 적으면 내용을 판정하지 않는다. 첫 장면이 다른 안을 올린다. 500은 가정이다.</li><li><strong>다음 편:</strong> 노래와 "짬!" 전환은 그대로 두고 골목 놀이만 바꾼다. 줄다리기, 물풍선, 연싸움이 이미 게임에 있다.</li></ul></div></article>
+</div>
+</section>
+<section class="band soft">
+<h2>요즘 흐름을 어떻게 썼나</h2>
+<table>
+<thead><tr><th scope="col">흐름</th><th scope="col">이 광고에서</th></tr></thead>
+<tbody>
+<tr><td data-l="흐름"><span>이름을 노래로 반복하는 광고. 넥슨 <a href="https://www.mc-plus.net/news/articleView.html?idxno=23273">메키송</a>은 줄임말만 되풀이해 약 977만 회 조회</span></td><td data-l="이 광고에서"><span>짬송. 24초 동안 "짬"이 계속 나온다. 광고비가 들어간 숫자라 조회 수까지 기대하지는 않는다</span></td></tr>
+<tr><td data-l="흐름"><span>현실처럼 시작해 <a href="https://investgame.net/news/pdf/2026-02-09-socialpeta_x_singular_x_aarki_2026_global_mobile_gaming_marketing/">실제 게임 화면으로 넘어가는</a> 광고</span></td><td data-l="이 광고에서"><span>현실 장면이 "짬!" 한 번에 게임으로 바뀐다</span></td></tr>
+<tr><td data-l="흐름"><span>노래 <a href="https://www.opus.pro/blog/viral-ai-video-styles-2026">박자에 맞춰 자르는</a> 숏폼</span></td><td data-l="이 광고에서"><span>모든 전환을 노래의 박자에 맞춘다. 후렴에서는 반 박자마다 바뀐다</span></td></tr>
+<tr><td data-l="흐름"><span>어른들이 다시 하는 <a href="https://www.openads.co.kr/content/contentDetail?contsId=18444">추억의 놀이</a></span></td><td data-l="이 광고에서"><span>20대 친구들이 옛날 골목에서 노는 장면</span></td></tr>
+</tbody>
+</table><p class="after small">앞의 세 가지는 업체와 매체가 낸 자료입니다. 흐름을 읽는 데만 쓰고, 성과를 약속하는 근거로 쓰지 않습니다.</p>
+</section>
+<section class="band">
+<h2 id="a2">축 2. 새긴다</h2>
+<div class="items">
+<article id="p5"><div class="who"><h3><span class="num">5</span> 한 문장</h3><p>짬이 나면, 짬게임</p></div><div><ul class="list"><li><strong>뜻:</strong> 몇 분이 비면 떠올릴 이름은 짬게임이다. "짬"이라는 말이 순간이면서 이름이라 다른 게임은 쓸 수 없다.</li><li><strong>같은 말을 하는 곳:</strong> 노래 후렴, 마지막 화면, 제목.</li></ul></div></article><article id="p6"><div class="who"><h3><span class="num">6</span> 감정</h3><p>반가움에서 신남으로</p></div><div><ul class="list"><li><strong>앞부분:</strong> 반가움. 노을, 흙먼지, 줄무늬 천막.</li><li><strong>"짬!" 네 번:</strong> 놀라움과 웃음. 진지하게 놀던 얼굴이 그대로 만화가 된다.</li><li><strong>후렴:</strong> 신남. 따라 하고 싶은 쉬운 동작 하나, 박자에 맞춰 주먹을 위로 든다.</li><li><strong>해 봐야 아는 것:</strong> 노래가 귀에 남는지. 하루 뒤에 흥얼거리는지로 판단한다.</li></ul></div></article><article id="p7"><div class="who"><h3><span class="num">7</span> 브랜드의 역할</h3><p>현실을 게임으로 바꾸는 소리</p></div><div><ul class="list"><li><strong>줄거리 한 문장:</strong> 골목에서 놀던 친구들이 <u>"짬!"</u> 소리에 게임 캐릭터로 바뀐다.</li><li><strong>이름이 곧 전환이다:</strong> "짬"을 빼면 화면이 바뀌지 않는다. 로고를 붙이는 광고가 아니라 이름이 일을 하는 광고다.</li><li><strong>바꿔 읽기:</strong> 다른 게임 이름을 넣으면 노래도 전환도 맞지 않는다.</li></ul></div></article><article id="p8"><div class="who"><h3><span class="num">8</span> 표식</h3><p>"짬!" 글자, 파란 머리띠, 짬송</p></div><div><ul class="list"><li><strong>"짬!" 글자:</strong> 로고의 주황색에 크림색과 먹색 테두리. 언제나 부딪치는 순간에 터진다.</li><li><strong>파란 머리띠와 노란 티셔츠:</strong> 골목체전 주인공의 옷. 현실 배우도 똑같이 입어서 같은 사람으로 보이게 한다.</li><li><strong>짬송:</strong> 후렴 "짬이 나면 짬게임, 짬 짬 짬게임". 홈페이지에서도 같은 노래를 튼다.</li><li><strong>다음 편에서도:</strong> 셋 다 바꾸지 않는다.</li></ul></div></article>
+</div>
+<h3 class="gap">짬송 노랫말</h3>
+<p class="lyrics">골목길에 닭싸움! 짬!
+담벼락에 공차기! 짬!
+떡볶이는 오백 원! 짬!
+뻥이요 뻥튀기! 짬!
+
+짬이 나면 짬게임!
+짬 짬 짬게임!
+짬이 나면 짬게임!</p>
+<p class="after">1분에 128박, 24초입니다. 한 줄이 여덟 박자이고 "짬!"은 여섯째 박자에 떨어집니다. 공개 모델 ACE-Step 1.5를 Claude가 실행해 만들므로 비용은 없습니다.</p>
+</section>
+<section class="band">
+<h2 id="a3">축 3. 움직인다</h2>
+<div class="items">
+<article id="p9"><div class="who"><h3><span class="num">9</span> 한 가지 행동</h3><p>프로필 링크를 눌러 한 판</p></div><div><ul class="list"><li><strong>마지막 화면:</strong> "짬이 나면 짬게임"을 크게, "설치 없이 바로 한 판"을 작게.</li><li><strong>왜 프로필인가:</strong> 쇼츠의 <a href="https://support.google.com/youtube/answer/13748639?hl=en">설명과 댓글에 적은 주소는 눌리지 않고</a>, 채널 프로필의 링크는 눌린다.</li><li><strong>부탁하지 않는 것:</strong> 구독, 좋아요, 댓글. 부탁은 하나만 한다.</li></ul></div></article><article id="p10"><div class="who"><h3><span class="num">10</span> 믿을 이유</h3><p>실제 게임 화면</p></div><div><ul class="list"><li><strong>게임 장면:</strong> 네 게임 모두 실제로 켜서 녹화한 화면만 쓴다. 보기 좋게 다시 그리지 않는다.</li><li><strong>"설치 없이 바로":</strong> 네 게임 모두 브라우저에서 앱 설치와 가입 없이 열리는 것을 확인했다.</li><li><strong>뻥차트에서 조심할 것:</strong> 돈이 불어나는 숫자는 화면에서 잘라 낸다. 투자 광고처럼 보이지 않게 차트가 튀어 오르는 모양만 쓴다.</li></ul></div></article><article id="p11"><div class="who"><h3><span class="num">11</span> 도착지</h3><p>짬게임 홈페이지</p></div><div><ul class="list"><li><strong>프로필 링크 첫째 줄:</strong> 이름은 "짬게임 바로 하기", 주소는 <a href="https://jjamgame.ddanjitgames.com">jjamgame.ddanjitgames.com</a></li><li><strong>이어지는 것:</strong> 홈페이지에서 광고와 같은 짬송을 틀고, 광고에 나온 네 게임이 모두 있다. 소리는 화면을 처음 누를 때 시작한다.</li><li><strong>미리 알려 줄 것:</strong> 골목체전과 마구시리즈는 가로 화면이다. 영상 설명에 "휴대폰을 눕혀서 하세요"를 적는다.</li></ul></div></article><article id="p12"><div class="who"><h3><span class="num">12</span> 판정</h3><p>축마다 숫자 하나, 공개 7일 뒤에 본다</p></div><div><table>
+<thead><tr><th scope="col">축</th><th scope="col">볼 숫자</th><th scope="col">보는 곳</th><th scope="col">첫 편의 기준</th><th scope="col">모자라면</th></tr></thead>
+<tbody>
+<tr><td data-l="축"><span>멈춘다</span></td><td data-l="볼 숫자"><span>처음 몇 초를 넘기지 않고 본 비율</span></td><td data-l="보는 곳"><span>유튜브 스튜디오의 <a href="https://support.google.com/youtube/answer/12220281?hl=en">계속 시청한 비율(Stayed to watch)</a></span></td><td data-l="첫 편의 기준"><span>기준선으로 기록. 두 첫 장면 가운데 높은 쪽을 다음 편에 쓴다</span></td><td data-l="모자라면"><span>2 첫 장면</span></td></tr>
+<tr><td data-l="축"><span>새긴다</span></td><td data-l="볼 숫자"><span>다음 날 "무슨 광고였어?"에 짬게임이라고 답한 사람</span></td><td data-l="보는 곳"><span>다섯 명에게 직접 묻기</span></td><td data-l="첫 편의 기준"><span>셋 이상. 가정</span></td><td data-l="모자라면"><span>8 표식, 짬송</span></td></tr>
+<tr><td data-l="축"><span>움직인다</span></td><td data-l="볼 숫자"><span>광고 전용 주소로 온 사람</span></td><td data-l="보는 곳"><span>Cloudflare 웹 분석</span></td><td data-l="첫 편의 기준"><span>기준선으로 기록</span></td><td data-l="모자라면"><span>9 행동, 11 도착지</span></td></tr>
+</tbody>
+</table><p class="after"><strong>공개 전에 만들 장치:</strong> 광고로 온 사람과 원래 오던 사람이 섞이지 않게 홈페이지에 광고 전용 주소를 하나 둡니다. 만드는 일은 Claude가 하고, 배포는 허락을 받은 뒤에 합니다.</p></div></article>
+</div>
+</section>
+<section class="band soft">
+<h2>편집 지시표</h2>
+<p class="lead">노래가 편집의 기준입니다. 전환은 모두 박자 위에서 일어나고, 짬송을 다시 뽑으면 같은 박자 자리에 그대로 맞춥니다.</p>
+<table>
+<thead><tr><th scope="col">노랫말</th><th scope="col">현실 장면</th><th scope="col">"짬!" 뒤의 게임 화면</th><th scope="col">전환과 소리</th></tr></thead>
+<tbody>
+<tr><td data-l="노랫말"><span>골목길에 닭싸움! 짬!</span></td><td data-l="현실 장면"><span>장면 1. 두 친구가 한 발로 뛰어 부딪친다</span></td><td data-l=""짬!" 뒤의 게임 화면"><span>골목체전 닭싸움. 부딪쳐 물에 빠질 때까지</span></td><td data-l="전환과 소리"><span>부딪치는 지점으로 화면이 빨려 들어가며 "짬!" 글자. 타격음</span></td></tr>
+<tr><td data-l="노랫말"><span>담벼락에 공차기! 짬!</span></td><td data-l="현실 장면"><span>장면 2. 골목에서 공을 찬다</span></td><td data-l=""짬!" 뒤의 게임 화면"><span>마구시리즈 축구. 공이 골대에 꽂힌다</span></td><td data-l="전환과 소리"><span>공이 담벼락에 맞는 순간. 공 차는 소리</span></td></tr>
+<tr><td data-l="노랫말"><span>떡볶이는 오백 원! 짬!</span></td><td data-l="현실 장면"><span>장면 3. 떡볶이를 호호 분다</span></td><td data-l=""짬!" 뒤의 게임 화면"><span>퇴근 타이쿤. 손님이 줄을 선다</span></td><td data-l="전환과 소리"><span>천막이 같은 자리에서 겹친다. 지글거리는 소리</span></td></tr>
+<tr><td data-l="노랫말"><span>뻥이요 뻥튀기! 짬!</span></td><td data-l="현실 장면"><span>장면 4. 뻥튀기 기계가 터진다</span></td><td data-l=""짬!" 뒤의 게임 화면"><span>뻥차트. 차트가 튀어 오른다</span></td><td data-l="전환과 소리"><span>흰 김이 화면을 덮었다 걷힌다. 글자는 "뻥!", 터지는 소리</span></td></tr>
+<tr><td data-l="노랫말"><span>짬이 나면 짬게임!</span></td><td data-l="현실 장면"><span>없음</span></td><td data-l=""짬!" 뒤의 게임 화면"><span>저녁 골목 무대에서 캐릭터가 셋으로 늘며 춤춘다</span></td><td data-l="전환과 소리"><span>글자 "짬이 나면 짬게임!"</span></td></tr>
+<tr><td data-l="노랫말"><span>짬 짬 짬게임!</span></td><td data-l="현실 장면"><span>장면 5. 친구들이 같은 동작으로 주먹을 든다</span></td><td data-l=""짬!" 뒤의 게임 화면"><span>여러 게임의 캐릭터가 섞여 춤추고, 게임 화면이 반 박자마다 바뀐다</span></td><td data-l="전환과 소리"><span>"짬!" 세 개가 박자마다 하나씩</span></td></tr>
+<tr><td data-l="노랫말"><span>짬이 나면 짬게임!</span></td><td data-l="현실 장면"><span>장면 6. 평상에 모여 앉아 휴대폰 게임을 들여다본다</span></td><td data-l=""짬!" 뒤의 게임 화면"><span>캐릭터 전원이 모인 마지막 화면</span></td><td data-l="전환과 소리"><span>"짬이 나면 짬게임", "설치 없이 바로 한 판"</span></td></tr>
+</tbody>
+</table>
+<h3 class="gap">표지, 제목, 설명</h3>
+<ul class="list"><li><strong>표지:</strong> 닭싸움 현실 장면과 게임 화면이 반씩 나뉘고 가운데에 "짬!"</li><li><strong>제목:</strong> 골목에서 닭싸움하다가 짬! | 짬이 나면 짬게임</li><li><strong>설명:</strong> 짬이 나면, 짬게임. 설치 없이 바로 한 판. 프로필 링크를 누르고, 가로 게임은 휴대폰을 눕혀서 하세요.</li></ul>
+</section>
+<section class="band">
+<h2>골목 현실 장면 제작 지시서</h2>
+<p class="lead">외부 도구에서는 글자와 소리가 없는 짧은 장면만 뽑습니다. "짬!" 글자, 전환, 노래, 효과음은 Claude가 편집에서 넣으므로, 고칠 때 장면을 다시 뽑지 않아도 됩니다.</p>
+<h3>1. 정한 규칙</h3>
+<ul class="list"><li><strong>사람은 모두 20대로 합니다.</strong> 추억의 놀이를 다시 하는 요즘 모습과 맞고, 아이의 얼굴을 AI로 만들지 않아도 됩니다. Flow에는 <a href="https://support.google.com/flow/answer/16353333?hl=en">미성년자를 보호하는 제한</a>도 있습니다.</li><li><strong>주인공 옷은 늘 같습니다.</strong> 노란 티셔츠, 남색 반바지, 파란 머리띠. 골목체전 캐릭터와 같은 차림입니다.</li><li><strong>골목은 하나로 보이게 합니다.</strong> 1990년대 초의 평범한 골목으로, 시멘트 블록 담, 붉은 벽돌 이층집, 전깃줄, 주황 줄무늬 천막, 늦은 오후의 빛을 씁니다.</li><li><strong>놀이 자세와 음식은 실제와 같아야 합니다.</strong> 닭싸움은 한 발을 접어 두 손으로 발목을 잡고 무릎으로 겨룹니다. 떡볶이는 길쭉한 떡, 세모난 어묵, 고추장 국물이 그대로 보여야 합니다.</li><li><strong>얼굴은 자연스러워야 합니다.</strong> 눈이나 얼굴을 키우지 않고, 확대해도 눈동자와 눈꺼풀이 또렷한 그림만 씁니다.</li></ul>
+<h3 class="gap">2. Flow에서 장면 여섯 개</h3>
+<p>시작 그림을 내려받아 넣고 지시문을 붙여 넣습니다. Video, Frames를 고르고 Omni Flash, 세로 9:16, 5초, 360p로 맞춥니다. 장면마다 다섯 개를 뽑아 하나를 고르고, 고른 것만 1080p로 키워 내려받습니다. 장면 1부터 뽑아 움직임이 자연스러운지 확인합니다.</p>
+<ol class="orders shots">
+<li><img src="../media/ad-dak-real.webp" alt="장면 1. 닭싸움 시작 그림"><div><h4>장면 1. 닭싸움</h4><p class="small"><a href="../media/ad-dak-real.webp" download>시작 그림 내려받기</a></p><p class="prompt" lang="en">The two friends hop toward each other on one leg while holding the other bent leg with both hands. In the third second their raised knees crash together and the man in pink starts to lose his balance, laughing. Photorealistic, natural film look, handheld camera with slight shake. Same faces, clothes and alley as the start frame. No text, no logos.</p><p><strong>고르는 기준:</strong> 무릎이 분명하게 부딪친다. 다리와 손의 수가 맞다</p></div></li>
+<li><img src="../media/ad-kick-real.webp" alt="장면 2. 공차기 시작 그림"><div><h4>장면 2. 공차기</h4><p class="small"><a href="../media/ad-kick-real.webp" download>시작 그림 내려받기</a></p><p class="prompt" lang="en">The soccer ball that the man in the yellow T-shirt has just kicked flies on, hits the cement-block wall inside the chalk goal and bounces back. Dust drifts up from the ground and he lowers his leg and grins. Photorealistic, natural film look, handheld camera with slight shake. Same faces, clothes and alley as the start frame. No text, no logos.</p><p><strong>고르는 기준:</strong> 공이 분필 골대 안에 맞는 순간이 보인다. 공이 하나다</p></div></li>
+<li><img src="../media/ad-ddeok-real.webp" alt="장면 3. 떡볶이 시작 그림"><div><h4>장면 3. 떡볶이</h4><p class="small"><a href="../media/ad-ddeok-real.webp" download>시작 그림 내려받기</a></p><p class="prompt" lang="en">The man in the yellow T-shirt blows on a hot rice cake, pops it into his mouth and opens his eyes wide with delight. Steam keeps rising from the pan. The rice cakes, fish cake and sauce keep their exact shape. Photorealistic, natural film look, handheld camera with slight shake. Same faces, clothes and alley as the start frame. No text, no logos.</p><p><strong>고르는 기준:</strong> 떡과 어묵의 모양이 그대로다. 김이 계속 오른다</p></div></li>
+<li><img src="../media/ad-pop-real.webp" alt="장면 4. 뻥튀기 시작 그림"><div><h4>장면 4. 뻥튀기</h4><p class="small"><a href="../media/ad-pop-real.webp" download>시작 그림 내려받기</a></p><p class="prompt" lang="en">The elderly vendor pulls the lever. The puffed-rice cannon goes off and a huge white cloud of steam fills the whole frame within one second while the friends jump and cover their ears. Photorealistic, natural film look, handheld camera with slight shake. Same faces, clothes and alley as the start frame. No text, no logos.</p><p><strong>고르는 기준:</strong> 흰 김이 화면을 거의 다 덮는다. 이 순간에 게임으로 넘어간다</p></div></li>
+<li><img src="../media/ad-group-real.webp" alt="장면 5. 다 같이 주먹 시작 그림"><div><h4>장면 5. 다 같이 주먹</h4><p class="small"><a href="../media/ad-group-real.webp" download>시작 그림 내려받기</a></p><p class="prompt" lang="en">The five friends bounce their knees twice and then punch one fist up into the air together on the same beat, twice, laughing at the camera. Photorealistic, natural film look, handheld camera with slight shake. Same faces, clothes and alley as the start frame. No text, no logos.</p><p><strong>고르는 기준:</strong> 다섯 명이 같은 순간에 주먹을 든다</p></div></li>
+<li><img src="../media/ad-end-real.webp" alt="장면 6. 평상 위의 한 판 시작 그림"><div><h4>장면 6. 평상 위의 한 판</h4><p class="small"><a href="../media/ad-end-real.webp" download>시작 그림 내려받기</a></p><p class="prompt" lang="en">The friends lean in closer around the sideways smartphone, tapping and laughing. In the third second they all cheer at once as if someone just won. Photorealistic, natural film look, handheld camera with slight shake. Same faces, clothes and alley as the start frame. No text, no logos.</p><p><strong>고르는 기준:</strong> 휴대폰 화면이 보이지 않는다. 표정이 자연스럽다</p></div></li>
+</ol>
+<p class="after">한 장면에 25크레딧, 여섯 장면에 150크레딧입니다. 하루 50크레딧이면 사흘에 나누어 무료로 끝납니다. Flow가 사람이 나온 시작 그림을 거절하면, 그 그림을 제미나이에 올려 같은 장면을 새로 그리게 한 뒤 그 그림을 씁니다. 이 지시문으로 아직 뽑아 보지는 않았습니다.</p>
+<p>휴대폰으로 직접 찍을 수 있으면 같은 구도로 찍은 영상이 가장 좋습니다.</p>
+<h3 class="gap">3. Claude에게 마지막 지시</h3>
+<p class="prompt">골목 장면 여섯 개를 올렸어. 짬게임 광고 총기획 최종본의 편집 지시표대로 완성본을 만들어 줘.</p>
+</section>
+<section class="band soft">
+<h2>진행과 내가 할 일</h2>
+<table>
+<thead><tr><th scope="col">매듭</th><th scope="col">만드는 것</th><th scope="col">확인할 것</th><th scope="col">내가 할 일</th></tr></thead>
+<tbody>
+<tr><td data-l="매듭"><span>1. 워킹 스켈레톤</span></td><td data-l="만드는 것"><span>짬송, 골목 시안 그림, 실제 게임 화면으로 24초를 끝까지 잇는다</span></td><td data-l="확인할 것"><span>새긴다. "짬!"에 바뀌는 것이 재미있고 노래가 귀에 남는지</span></td><td data-l="내가 할 일"><span>임시 광고를 보고 노래와 분위기 고르기</span></td></tr>
+<tr><td data-l="매듭"><span>2. 살 붙이기</span></td><td data-l="만드는 것"><span>골목 장면 여섯 개를 움직이는 영상으로 바꾼다. 광고 전용 주소를 만든다</span></td><td data-l="확인할 것"><span>멈춘다. 첫 2초만 보고 계속 보고 싶은지</span></td><td data-l="내가 할 일"><span>Flow에서 장면을 뽑아 내려받기. 크레딧 한도 때문에 사흘에 나눠서</span></td></tr>
+<tr><td data-l="매듭"><span>3. 공개</span></td><td data-l="만드는 것"><span>첫 장면이 다른 두 편을 일주일 간격으로 올린다</span></td><td data-l="확인할 것"><span>움직인다. 7일 뒤 숫자 세 개를 적는다</span></td><td data-l="내가 할 일"><span>채널에 올리고 프로필 링크 넣기. 다섯 명에게 다음 날 묻기</span></td></tr>
+</tbody>
+</table>
+</section>
+<section class="band">
+<h2>공개 전에 지킬 것</h2>
+<ul class="list"><li><strong>게임과 다른 내용으로 광고하지 않습니다.</strong> <a href="https://www.nepla.ai/law/게임산업진흥에-관한-법률">게임산업법 34조</a>가 등급받은 내용과 다른 광고와 사행심을 부추기는 광고를 막습니다. 2027년 4월 21일에 <a href="https://www.law.go.kr/lsInfoP.do?lsiSeq=291207">바뀐 법이 시행</a>되니, 그 뒤에 올리면 다시 봅니다.</li><li><strong>시험판의 등급분류를 확인합니다.</strong> 같은 법 21조의 예외에 짬게임이 드는지는 확인하지 못했습니다. 광고로 사람을 모으기 전에 게임물관리위원회에 묻는 것이 안전합니다.</li><li><strong>Flow 장면에는 눈에 보이는 표시가 들어갑니다.</strong> <a href="https://support.google.com/flow/answer/16353333?hl=en">한국에서는 자동</a>이고, 가리거나 잘라 내지 않습니다. 구글이 광고에 써도 된다고 적은 문구는 찾지 못했습니다. 직접 찍은 영상을 쓰면 이 문제가 없습니다.</li><li><strong>AI 사용을 표시합니다.</strong> 실사처럼 보이는 사람과 골목, 그리고 노래가 AI로 만든 것이므로 올릴 때 유튜브의 <a href="https://support.google.com/youtube/answer/14328491?hl=en">AI 표시</a>를 켭니다.</li></ul>
+</section>
+  </main>
+  <footer class="band">2026년 12월 28일 최종본. 만들어 본 결과로 바뀌는 것은 이 문서에 바로 반영합니다.</footer>
+</body>
+</html>

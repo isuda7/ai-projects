@@ -39,6 +39,13 @@ audio { width: 100%; }
 .menu a:hover { text-decoration: underline; }
 .menu a[aria-current] { border-color: #ff8088; font-weight: 700; }
 .menu .hub { margin-left: auto; opacity: .85; }
+.more { position: relative; }
+.more summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; }
+.more .on { font-weight: 700; text-decoration: underline; text-decoration-color: #ff8088; text-decoration-thickness: 3px; text-underline-offset: 10px; }
+.more div { position: absolute; z-index: 2; left: 0; top: 100%; display: grid; width: min(320px, 90vw); padding: 8px 18px; background: var(--deep); border: 1px solid #75698a; }
+.more summary::after { content: '▾'; margin-left: 6px; }
+.more[open] summary::after { content: '▴'; }
+.more small { margin-left: 10px; font-size: 14px; color: #dccfe2; }
 .hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(24px, 4vw, 56px); align-items: center; padding: clamp(28px, 4vw, 60px) max(5vw, 16px); }
 .hero p { margin-top: 18px; }
 .hero figcaption { margin-top: 10px; font-size: 14px; color: #dccfe2; }
@@ -83,6 +90,9 @@ footer { font-size: 14px; color: var(--mute); }
 @media (max-width: 760px) {
   .menu { gap: 0 18px; }
   .menu .hub { margin-left: 0; }
+  .menu { position: relative; }
+  .more { position: static; }
+  .more div { left: max(5vw, 16px); top: auto; }
   .log article { grid-template-columns: minmax(0, 1fr); }
   thead { display: none; }
   tr { display: block; padding: 14px 0; border-bottom: 1px solid var(--line); }

@@ -3,23 +3,25 @@
 AI를 활용한 영상·음악 창작의 기획과 진행 과정을 웹으로 보는 자료입니다.
 주소: https://convention.ddanjitgames.com/Media-Creation/
 
-| 파일 | 내용 |
+| 자리 | 내용 |
 |---|---|
 | `index.html` | 현재 상태, 가능한 작업, 한계 |
-| `ad-planning.html` | 성공적인 광고 기획. 어느 광고에나 쓰는 세 축, 열두 항목, 검증 방법 |
-| `jjamgame-ad.html` | 짬게임 광고 총기획 최종본. 고칠 것은 여기에 바로 반영 |
-| `jjamgame-ad-v2.html` | 예전 주소로 들어온 사람을 최종본으로 보냄 |
-| `short-film/` | Kling 20분 단편 총기획과 세부기획. 원본은 `kling-short-film-plan.md` 하나이고, 고친 뒤 `python3 build.py`를 실행하면 웹 쪽이 다시 만들어짐 |
-| `plan.html` | 도구 조건과 한도, 1분 영상 10일 계획, 유료가 필요한 경우와 Kling 요금 |
-| `making.html` | 제작 방법. 그림, 움직임, 이야기, 노래, 목소리, 발음에서 통한 것과 통하지 않은 것 |
-| `workflow.html` | 진행 순서, 여러 플랫폼을 섞어 쓰는 방법 |
-| `dry-run.html` | 드라이 런 결과, 사람이 할 일, 공통 8단계 |
-| `tools.html` | 무료 도구의 이용 조건, 권리와 규칙 |
 | `log.html` | 단계별 과정 기록 |
-| `media/` | 시험 결과물 |
-| `template/` | 빈 작업 폴더와 단계 확인 도구 |
+| `method/` | 모든 작품에 되풀이해 쓰는 방법 |
+| `method/ad-planning.html` | 성공적인 광고 기획. 어느 광고에나 쓰는 세 축, 열두 항목, 검증 방법 |
+| `method/workflow.html` | 진행 순서, 여러 플랫폼을 섞어 쓰는 방법 |
+| `method/plan.html` | 도구 조건과 한도, 1분 영상 10일 계획, 유료가 필요한 경우와 Kling 요금 |
+| `method/tools.html` | 무료 도구의 이용 조건, 권리와 규칙 |
+| `method/making.html` | 제작 방법. 그림, 움직임, 이야기, 노래, 목소리, 발음에서 통한 것과 통하지 않은 것 |
+| `method/dry-run.html` | 드라이 런 결과, 사람이 할 일, 공통 8단계 |
+| `method/template/` | 빈 작업 폴더와 단계 확인 도구 |
+| `works/` | 작품 하나에만 쓰는 기획 |
+| `works/jjamgame-ad.html` | 짬게임 광고 총기획 최종본. 고칠 것은 여기에 바로 반영 |
+| `works/short-film/` | Kling 20분 단편 총기획과 세부기획. 원본은 `kling-short-film-plan.md` 하나이고, 고친 뒤 `python3 build.py`를 실행하면 웹 쪽이 다시 만들어짐 |
+| `media/` | 시험 결과물과 그림. 영상과 음악은 이 폴더 바로 아래에 둠 |
 
 ## 업데이트 규칙
+- 다른 작품에도 쓸 것은 `method/`에, 작품 하나에만 쓸 것은 `works/`에 넣습니다. 쪽을 더하면 메뉴가 있는 모든 쪽의 메뉴에도 더합니다.
 - 기획할 때마다 고치지 않고, 단계 하나가 끝나는 큰 단위로 업데이트합니다.
 - 업데이트할 때 `log.html` 맨 위에 단계를 추가하고, 나머지 쪽은 최신 상태로 고칩니다.
 - 직접 시험한 것과 자료로만 확인한 것을 구분하고, 가격에는 확인한 날짜를 적습니다.
